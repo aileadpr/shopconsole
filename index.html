@@ -616,10 +616,12 @@ $("#orderForm").addEventListener("submit", async e => {
         "If you have already paid, no action is needed: you'll receive your tracking number by email as soon as your order ships.\n\n" +
         "Any questions? Just reply to this email.\n\nCustomer Service");
       Object.entries(payload).forEach(([k, v]) => fd.append(k, v == null ? "" : String(v)));
-      await Promise.race([
-        fetch(CONFIG.WEBHOOK_URL, { method: "POST", mode: "no-cors", keepalive: true, body: fd }),
-        new Promise(r => setTimeout(r, 2500))
+      const sent = await Promise.race([
+        fetch(CONFIG.WEBHOOK_URL, { method: "POST", mode: "no-cors", keepalive: true, body: fd }).then(() => true, () => false),
+        new Promise(r => setTimeout(() => r(null), 6000))
       ]);
+      // backup: if the request did not complete in time, hand it to the browser so it survives the redirect
+      if (sent !== true) { try { navigator.sendBeacon(CONFIG.WEBHOOK_URL, fd); } catch(_) {} }
     } catch(_) {}
   }
   window.location.href = opt.lumino;

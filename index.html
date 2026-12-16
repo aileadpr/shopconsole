@@ -488,6 +488,9 @@ const money = n => {
   const v = n * CURRENCIES[CUR];
   try { return new Intl.NumberFormat("en", { style: "currency", currency: CUR, maximumFractionDigits: v >= 1000 ? 0 : 2 }).format(v); } catch(_) { return CUR + " " + v.toFixed(2); }
 };
+// Meta click/browser ids, saved on landing so the server-side Purchase can be attributed to the ad
+const META_IDS = () => { const ck = n => { const m = document.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)")); return m ? m[1] : ""; }; let fbc = ck("_fbc"), fbp = ck("_fbp"); try { if (!fbc) fbc = localStorage.getItem("meta_fbc") || ""; } catch(_) {} return { fbc: fbc, fbp: fbp }; };
+try { const id = new URLSearchParams(location.search).get("fbclid"); if (id) localStorage.setItem("meta_fbc", "fb.1." + Date.now() + "." + id); } catch(_) {}
 const FB_MAP = { ViewContent: "ViewContent", InitiateCheckout: "InitiateCheckout", AddPaymentInfo: "AddPaymentInfo", SubmitForm: "Lead" };
 const ttq_ = (ev, data) => { try { if (window.ttq) window.ttq.track(ev, data || {}); } catch(e){} try { if (window.fbq && window.FB_PIXEL_ID) { if (FB_MAP[ev]) fbq("track", FB_MAP[ev], data || {}); else fbq("trackCustom", ev, data || {}); } } catch(e){} };
 
@@ -601,7 +604,8 @@ $("#orderForm").addEventListener("submit", async e => {
     source: new URLSearchParams(location.search).get("utm_source") || "",
     campaign: new URLSearchParams(location.search).get("utm_campaign") || "",
     adset: new URLSearchParams(location.search).get("utm_term") || "",
-    ad: new URLSearchParams(location.search).get("utm_content") || ""
+    ad: new URLSearchParams(location.search).get("utm_content") || "",
+    fbc: META_IDS().fbc, fbp: META_IDS().fbp, ua_enc: encodeURIComponent(navigator.userAgent || "")
   };
 
   const btn = $("#submitBtn");

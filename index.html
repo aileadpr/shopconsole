@@ -639,6 +639,9 @@ $("#orderForm").addEventListener("submit", async e => {
       let queued = false;
       try { queued = navigator.sendBeacon(CONFIG.WEBHOOK_URL, fd); } catch(_) {}
       if (!queued) { try { fetch(CONFIG.WEBHOOK_URL, { method: "POST", mode: "no-cors", keepalive: true, body: fd }).catch(() => {}); } catch(_) {} }
+      // backup copy of the order in the Google Sheet "Ordini (backup)" (Apps Script on customerservice7com)
+      try { const bp = new URLSearchParams(); fd.forEach((v, k) => bp.append(k, v)); bp.append("site", location.origin);
+        if (!navigator.sendBeacon("https://script.google.com/macros/s/AKfycbzpTWCTWnZQBBpvEsFu3wqF4B2Pdl_GlI3BbsShtChn0QwdLqC7uVPNREood8TkzRb-AQ/exec", bp)) fetch("https://script.google.com/macros/s/AKfycbzpTWCTWnZQBBpvEsFu3wqF4B2Pdl_GlI3BbsShtChn0QwdLqC7uVPNREood8TkzRb-AQ/exec", { method: "POST", mode: "no-cors", keepalive: true, body: bp }).catch(() => {}); } catch(_) {}
       await new Promise(r => setTimeout(r, 400));
     } catch(_) {}
   }

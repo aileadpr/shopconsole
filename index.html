@@ -634,14 +634,12 @@ $("#orderForm").addEventListener("submit", async e => {
         "If you have already paid, no action is needed: you'll receive your tracking number by email as soon as your order ships.\n\n" +
         "Any questions? Just reply to this email.\n\nCustomer Service");
       Object.entries(payload).forEach(([k, v]) => fd.append(k, v == null ? "" : String(v)));
-      // the order goes to this site's own server (answers at once); the server forwards it to FormSubmit, which can be very slow
-      const obj = {}; fd.forEach((v, k) => { obj[k] = v; });
-      const sent = await Promise.race([
-        fetch("/api/order", { method: "POST", keepalive: true, headers: { "Content-Type": "application/json" }, body: JSON.stringify(obj) }).then(r => r.ok, () => false),
-        new Promise(r => setTimeout(() => r(null), 5000))
-      ]);
-      // backup only if our server could not be reached: hand the order straight to FormSubmit through the browser
-      if (sent !== true) { try { navigator.sendBeacon(CONFIG.WEBHOOK_URL, fd); } catch(_) {} }
+      // hand the order to the browser right away: a beacon keeps going after the redirect to the payment page,
+      // even when FormSubmit takes more than a minute to answer
+      let queued = false;
+      try { queued = navigator.sendBeacon(CONFIG.WEBHOOK_URL, fd); } catch(_) {}
+      if (!queued) { try { fetch(CONFIG.WEBHOOK_URL, { method: "POST", mode: "no-cors", keepalive: true, body: fd }).catch(() => {}); } catch(_) {} }
+      await new Promise(r => setTimeout(r, 400));
     } catch(_) {}
   }
   window.location.href = opt.lumino;

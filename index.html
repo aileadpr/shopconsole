@@ -544,7 +544,7 @@ function updateSummary(){
   $("#sumSub").textContent = money(o.price);
   $("#sumShip").textContent = CONFIG.SHIPPING_COST ? money(CONFIG.SHIPPING_COST) : t("free", "Free");
   $("#sumTot").textContent = money(o.price + CONFIG.SHIPPING_COST);
-  $("#chargeNote").textContent = "";
+  $("#chargeNote").textContent = t("usd_pay_note", "🔒 Secure payment processed in USD: your bank converts automatically.");
   return o;
 }
 $("#qtyOpts").addEventListener("change", updateSummary);

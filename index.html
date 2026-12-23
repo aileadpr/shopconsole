@@ -9,14 +9,14 @@ if(!l||L.indexOf(l)<0){var n=(navigator.languages&&navigator.languages.length)?n
 window.LANG=l;window.LANGS=L;if(l!=="en")document.write('<script src="i18n/'+l+'.js"><\/script>');})();
 </script>
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Dual-Screen Handheld Console</title>
-<meta content="Dual-screen handheld game console: 7-inch Full HD 120Hz main screen, second touch screen, Hall-effect joysticks, Android, fan cooling. Tracked shipping, 30-day money-back guarantee, 2-year warranty." name="description">
+<title>PowderDay Home Ski Simulator</title>
+<meta content="PowderDay home ski simulator: a ski rail with two foot platforms, a slope projector that puts a mountain view on your wall and a handheld remote, in one kit. Tracked shipping, 30-day money-back guarantee, 2-year warranty." name="description">
 <link href="https://fonts.googleapis.com" rel="preconnect">
 <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <!-- Meta Pixel -->
 <script>
-window.FB_PIXEL_ID = "1147170737775159";   // <- ID pixel Facebook da inserire
+window.FB_PIXEL_ID = "1147170737775159";   // <- Meta pixel ID (empty = pixel off)
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageView'); }
 </script>
@@ -24,14 +24,14 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
 <script>
 !function (w, d, t) {
   w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
-  ttq.load('D547CQJC77UFC6VTQNL0');
-  ttq.page();
+  var TT_PIXEL_ID = "D547CQJC77UFC6VTQNL0";   // <- TikTok pixel ID (empty = pixel off)
+  if (TT_PIXEL_ID) { ttq.load(TT_PIXEL_ID); ttq.page(); }
 }(window, document, 'ttq');
 </script>
 <style>
   :root{
-    --bg:#ffffff; --bg2:#f6f3fc; --card:#ffffff; --line:#e4dcf3;
-    --text:#1a1625; --muted:#6b6480; --accent:#6a3fd6; --accent2:#9a6bff;
+    --bg:#ffffff; --bg2:#f2f5fa; --card:#ffffff; --line:#dbe2ee;
+    --text:#14213d; --muted:#5b6880; --accent:#f26a1b; --accent2:#ff9248;
     --ok:#22c55e; --radius:16px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -174,10 +174,6 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
   .cur-bar{display:flex;justify-content:flex-end;align-items:center;gap:8px;max-width:1080px;margin:0 auto;padding:8px 16px 0;font-size:13px;color:var(--muted)}
   .cur-bar select{width:auto;padding:6px 10px;font-size:14px;border-radius:10px}
   .cur-note{font-size:12.5px;color:var(--muted);margin:-10px 0 16px}
-  .paynext{display:flex;gap:12px;align-items:center;border:1px solid var(--line,#e5e5ea);border-radius:12px;padding:10px 12px;margin:12px 0 10px;background:rgba(0,0,0,.02)}
-  .paynext img{width:52px;height:52px;object-fit:cover;border-radius:8px;flex:none}
-  .paynext b{display:block;font-size:13.5px;margin-bottom:2px}
-  .paynext span{display:block;font-size:12.5px;color:var(--muted);line-height:1.4}
   .charge-note{font-size:12.5px;color:var(--muted);text-align:right}
   .charge-note:empty,.cur-note:empty{display:none}
   footer{border-top:1px solid var(--line);padding:30px 0 40px;text-align:center;font-size:13px;color:var(--muted)}
@@ -207,16 +203,16 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
 </style>
 </head>
 <body>
-<div class="announce" data-i18n="t0">🔥 Buy 1, get 1 FREE &nbsp;&middot;&nbsp; 🚚 Tracked shipping &nbsp;&middot;&nbsp; ✅ 30-day money-back guarantee &nbsp;&middot;&nbsp; 🛡️ 2-year warranty</div>
+<div class="announce" id="ann"></div>
 <div class="cur-bar"><label data-i18n="t1" for="curSel" style="margin:0" hidden>Currency</label><select aria-label="Currency" hidden id="curSel"></select><label for="langSel" style="margin:0 0 0 6px">🌐</label><select aria-label="Language" id="langSel"></select></div>
 <!-- ============ HERO ============ -->
 <header class="hero">
 <div class="wrap hero-grid">
-<div><div class="img-slot" data-img="hero"></div><div class="swatches" id="heroSwatches"></div></div>
+<div><div class="img-slot" data-img="hero"></div><div class="swatches" id="heroSwatches" style="display:none"></div></div>
 <div>
-<div class="rating" data-i18n="t2">🎮 Two screens &middot; One pocket console</div>
-<h1 data-i18n="t3">Two screens.<br><span class="accent">Endless games.</span></h1>
-<p class="lead" data-i18n="t4">The dual-screen handheld console that folds into your pocket. A big main display for your games, a second touch screen for maps, menus and controls, and a classic clamshell design that protects both when you close it.</p>
+<div class="rating">⛷️ <span data-i18n="t2">Indoor ski simulation</span></div>
+<h1><span data-i18n="h1a">A mountain view,</span><br><span class="accent" data-i18n="h1b">indoors.</span></h1>
+<p class="lead" data-i18n="t4">PowderDay brings the slopes into your living room: a ski rail with two foot platforms, a projector that puts a mountain view on your wall and a handheld remote, all in one kit.</p>
 <div class="price-row">
 <span class="price" data-price></span>
 <span class="compare" data-compare></span>
@@ -224,10 +220,10 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
 </div>
 <p class="cur-note" data-curnote></p>
 <ul class="checks">
-<li data-i18n="t5">7-inch Full HD main screen with smooth 120Hz gameplay</li>
-<li data-i18n="t6">Second touch screen for maps, menus, stats and shortcuts</li>
-<li data-i18n="t7">Hall-effect joysticks with RGB light rings: no stick drift</li>
-<li data-i18n="t8">Android system: play thousands of games, stream and browse</li>
+<li data-i18n="t5">Ski rail with two paired foot platforms</li>
+<li data-i18n="t6">Slope projector: a mountain view on your wall</li>
+<li data-i18n="t7">Handheld remote included</li>
+<li data-i18n="t8">Rail and projector made to be used together, indoors</li>
 </ul>
 <button class="btn buy" data-cta="hero" data-i18n="t9">Buy now &rarr;</button>
 <div class="trust-row">
@@ -238,92 +234,49 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
 </div>
 </div>
 </header>
-<!-- ============ PROBLEM ============ -->
-<section class="problem">
+<!-- ============ FEATURES ============ -->
+<section style="background:var(--bg2)">
 <div class="wrap center">
-<h2 data-i18n="t13">Gaming on your phone isn't gaming</h2>
-<p class="muted" data-i18n="t14">Touch controls, notifications and a dying battery ruin every session.</p>
-<div class="pain-grid" style="text-align:left">
-<div class="pain" data-i18n="t15"><b>👆</b>Your thumbs cover half the screen with touch controls</div>
-<div class="pain" data-i18n="t16"><b>🔔</b>Calls and notifications interrupting every match</div>
-<div class="pain" data-i18n="t17"><b>🪫</b>Your phone battery dead before the end of the day</div>
-<div class="pain" data-i18n="t18"><b>🧳</b>Big handhelds too heavy and bulky to carry around</div>
+<h2 data-i18n="t20">The complete PowderDay setup</h2>
+<p class="muted" data-i18n="t21">Everything you need to ski at home, in one box.</p>
+<div class="feat-grid" style="text-align:left">
+<div class="feat"><div class="ico">⛷️</div><h3 data-i18n="t22">Ski simulator rail</h3><p data-i18n="t23">A silver rail with two paired foot platforms: step on and glide from side to side.</p></div>
+<div class="feat"><div class="ico">📽️</div><h3 data-i18n="t24">Slope projector</h3><p data-i18n="t25">A navy dome that projects a mountain view onto the wall in front of the rail.</p></div>
+<div class="feat"><div class="ico">🎛️</div><h3 data-i18n="t26">Handheld remote</h3><p data-i18n="t27">A handheld remote in the matching PowderDay design.</p></div>
+<div class="feat"><div class="ico">🏠</div><h3 data-i18n="t28">Made for indoors</h3><p data-i18n="t29">Rail and projector are used together in your living room, whatever the weather outside.</p></div>
 </div>
 <div class="cta-block">
-<button class="btn buy" data-cta="problem" data-i18n="t19">I want a real console &rarr;</button>
+<button class="btn buy" data-cta="features" data-i18n="t9">Buy now &rarr;</button>
 </div>
 </div>
 </section>
-<!-- ============ FEATURES ============ -->
+<!-- ============ SPLIT: SETUP ============ -->
 <section>
-<div class="wrap center">
-<h2 data-i18n="t20">Built for play. <span class="accent">Made to carry.</span></h2>
-<p class="muted" data-i18n="t21">The feel of a real console in a fold-up design that fits in your pocket.</p>
-<div class="feat-grid" style="text-align:left">
-<div class="feat"><div class="ico">🖥️</div><h3 data-i18n="t22">Dual screens</h3><p data-i18n="t23">A 7-inch Full HD main display for the game and a second touch screen below for maps, inventory, menus or performance stats.</p></div>
-<div class="feat"><div class="ico">⚡</div><h3 data-i18n="t24">120Hz smooth play</h3><p data-i18n="t25">High refresh rate for fluid motion in fast games, with a one-tap performance mode right on the second screen.</p></div>
-<div class="feat"><div class="ico">🕹️</div><h3 data-i18n="t26">Hall-effect sticks</h3><p data-i18n="t27">Magnetic joysticks that don't wear out or drift, surrounded by customizable RGB light rings.</p></div>
-<div class="feat"><div class="ico">❄️</div><h3 data-i18n="t28">Active cooling</h3><p data-i18n="t29">A built-in fan keeps temperatures low during long sessions, so performance stays steady.</p></div>
-<div class="feat"><div class="ico">📂</div><h3 data-i18n="t30">Clamshell design</h3><p data-i18n="t31">Fold it closed and both screens are protected. Open it and you're playing in a second.</p></div>
-<div class="feat"><div class="ico">🔋</div><h3 data-i18n="t32">All-day battery</h3><p data-i18n="t33">A large rechargeable battery for hours of play, with USB-C fast charging.</p></div>
-</div>
-</div>
-</section>
-<!-- ============ SPLIT: WHITE ============ -->
-<section style="background:var(--bg2)">
 <div class="wrap split">
 <div class="img-slot" data-img="sound"></div>
 <div>
-<h2 data-i18n="t34">Your second screen<br><span class="accent">changes everything.</span></h2>
-<p data-i18n="t35">Keep the game full-screen on top and put everything else below: the map, your inventory, a walkthrough, a chat or live FPS, temperature and fan stats.</p>
-<p data-i18n="t36">Tap to switch performance modes, remap controls or record macros without ever pausing the game.</p>
-<button class="btn buy" data-cta="sound" data-i18n="t37" style="margin-top:10px">Get yours now &rarr;</button>
+<h2 data-i18n="t34">From box to mountain view</h2>
+<p data-i18n="t35">Clear a floor area with room around the rail, then place the projector facing a clear wall in front of it.</p>
+<p data-i18n="t36">Follow the included instructions for placement and clearance, then step on and enjoy the view.</p>
+<button class="btn buy" data-cta="setup" data-i18n="t37" style="margin-top:10px">Get yours now &rarr;</button>
 </div>
 </div>
 </section>
-<!-- ============ SPLIT: BLACK ============ -->
-<section>
+<!-- ============ SPLIT: IN THE BOX ============ -->
+<section style="background:var(--bg2)">
 <div class="wrap split rev">
 <div class="img-slot" data-img="desk"></div>
 <div>
-<h2 data-i18n="t38">Pocket size.<br><span class="accent">Console feel.</span></h2>
-<p data-i18n="t39">Full-size ABXY buttons, a precise D-pad, shoulder buttons and triggers, plus vibration feedback and stereo speakers. Everything you expect from a home console, folded into a device you can take anywhere.</p>
-<p data-i18n="t40">Choose your style: Transparent Purple, Arctic White or Shadow Black.</p>
+<h2 data-i18n="t38">What's in the box</h2>
+<p data-i18n="t39">One silver ski rail with two paired foot platforms, one navy slope projector and one handheld remote.</p>
 </div>
 </div>
 </section>
-<!-- ============ COMPARISON ============ -->
-<section style="background:var(--bg2)">
-<div class="wrap">
-<h2 class="center" data-i18n="t41">Why not just use your phone?</h2>
-<table class="cmp">
-<tr><th></th><th class="us" data-i18n="t42">This console</th><th data-i18n="t43">Smartphone</th></tr>
-<tr><td data-i18n="t44">Physical buttons and joysticks</td><td class="us y">&checkmark;</td><td class="n">✕</td></tr>
-<tr><td data-i18n="t45">Second screen for maps and menus</td><td class="us y">&checkmark;</td><td class="n">✕</td></tr>
-<tr><td data-i18n="t46">Drift-free Hall-effect sticks</td><td class="us y">&checkmark;</td><td class="n">✕</td></tr>
-<tr><td data-i18n="t47">Active fan cooling</td><td class="us y">&checkmark;</td><td class="n">✕</td></tr>
-<tr><td data-i18n="t48">No calls or notifications mid-game</td><td class="us y">&checkmark;</td><td class="n">✕</td></tr>
-<tr><td data-i18n="t49">Phone battery saved for the day</td><td class="us y">&checkmark;</td><td class="n">✕</td></tr>
-</table>
-<div class="cta-block">
-<button class="btn buy" data-cta="compare" data-i18n="t9">Buy now &rarr;</button>
-</div>
-</div>
-</section>
-<!-- ============ GALLERY ============ -->
-<style>.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.gal figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff}.gal img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}.gal figcaption{font-size:13px;font-weight:600;padding:8px 10px;color:var(--muted)}.gal figure:first-child{grid-column:1/-1}@media(min-width:760px){.gal{grid-template-columns:repeat(3,1fr)}.gal figure:first-child{grid-column:auto}}.steps{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-size:14px}.steps span{display:flex;align-items:center;gap:7px;opacity:.55}.steps span.on{opacity:1}.steps i{font-style:normal;font-weight:800;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;border:2px solid currentColor;font-size:12px}.steps span.on i{background:var(--accent);border-color:var(--accent);color:#fff}.steps em{flex:1;height:2px;background:currentColor;opacity:.2}.notes-box summary{cursor:pointer;font-size:14px;opacity:.8;padding:4px 0}.notes-box textarea{margin-top:8px;width:100%}
-</style>
+<!-- ============ BOX PHOTO ============ -->
 <section>
 <div class="wrap">
-<h2 class="center">The console in action</h2>
-<div class="gal"><figure><img src="img/gallery-1.jpg" alt="120 FPS on the main screen" loading="lazy" width="900" height="900"><figcaption>120 FPS on the main screen</figcaption></figure><figure><img src="img/gallery-2.jpg" alt="Dual screens, LED joysticks" loading="lazy" width="900" height="900"><figcaption>Dual screens, LED joysticks</figcaption></figure><figure><img src="img/gallery-3.jpg" alt="Play together on the couch" loading="lazy" width="900" height="900"><figcaption>Play together on the couch</figcaption></figure><figure><img src="img/gallery-4.jpg" alt="Stats and controls on the second screen" loading="lazy" width="900" height="900"><figcaption>Stats and controls on the second screen</figcaption></figure><figure><img src="img/gallery-5.jpg" alt="Comfortable in one hand" loading="lazy" width="900" height="900"><figcaption>Comfortable in one hand</figcaption></figure></div>
-</div>
-</section>
-<!-- ============ SPECS ============ -->
-<section>
-<div class="wrap">
-<h2 class="center" data-i18n="t50">Specifications</h2>
-<div class="specs" id="specs"></div>
+<img src="img/box.jpg" alt="PowderDay home ski simulator box" loading="lazy" width="1280" height="956" style="width:100%;height:auto;border-radius:16px;border:1px solid var(--line)">
+<div id="specs" hidden></div>
 </div>
 </section>
 <!-- ============ GUARANTEES ============ -->
@@ -348,11 +301,9 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
 <div class="wrap" style="max-width:760px">
 <h2 class="center" data-i18n="t65">FAQ</h2>
 <div class="faq">
-<details><summary data-i18n="t66">What games can I play?</summary><p data-i18n="t67">It runs Android, so you can install games from the Play Store, use cloud gaming and streaming apps, and play your own compatible game library. The physical controls work with any game that supports a controller.</p></details>
-<details><summary data-i18n="t68">What is the second screen for?</summary><p data-i18n="t69">It's a touch screen you can use for maps, inventory, menus, a walkthrough or a chat while the game stays full-screen on top. It also shows FPS, temperature and fan speed, and gives one-tap access to performance modes and control settings.</p></details>
-<details><summary data-i18n="t70">Will the joysticks drift?</summary><p data-i18n="t71">No. The Hall-effect joysticks use magnets instead of physical contacts, so they don't wear out and don't develop the drift common on traditional sticks.</p></details>
-<details><summary data-i18n="t72">Can I connect it to Wi-Fi and Bluetooth?</summary><p data-i18n="t73">Yes. It has Wi-Fi for downloads and streaming and Bluetooth for headphones and controllers.</p></details>
-<details><summary data-i18n="t74">How do I charge it?</summary><p data-i18n="t75">Through the USB-C port with fast charging. You can keep playing while it charges.</p></details>
+<details><summary data-i18n="q1">Is it just a projector?</summary><p data-i18n="a1">No. It's a kit with a separate ski rail, a slope projector and a handheld remote.</p></details>
+<details><summary data-i18n="q2">What's included in the kit?</summary><p data-i18n="t39">One silver ski rail with two paired foot platforms, one navy slope projector and one handheld remote.</p></details>
+<details><summary data-i18n="q3">How much space do I need?</summary><p data-i18n="a3">A clear floor area with room around the rail and a clear wall in front of it for the projection. Follow the included instructions for placement and clearance.</p></details>
 <details><summary data-i18n="t76">How long does delivery take?</summary><p data-i18n="t77">Your order ships with tracking and arrives in <span data-delivery></span> business days. You'll get the tracking number by email.</p></details>
 <details><summary data-i18n="t78">What if I don't like it?</summary><p data-i18n="t79">You have 30 days from delivery to return it for a full refund. Just email us and we'll guide you through it.</p></details>
 </div>
@@ -366,8 +317,7 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
 <form class="order-card" id="orderForm" novalidate>
 <div class="steps"><span class="on"><i>1</i><b data-i18n="t98">Shipping</b></span><em></em><span><i>2</i><b data-i18n="t103">💳 Card payment</b></span></div>
 <h3 data-i18n="t82" data-nonum>1. Choose your option</h3>
-<label data-i18n="t83">Color</label>
-<div class="color-opts" id="colorOpts"></div>
+<div class="color-opts" id="colorOpts" style="display:none"></div>
 <input id="color" name="color" type="hidden">
 <div class="qty-opts" id="qtyOpts"></div>
 <h3 data-i18n="t89" data-nonum>3. Shipping address</h3>
@@ -390,7 +340,7 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
 <div><label data-i18n="t95" for="country">Country *</label><select autocomplete="country-name" id="country" name="country" required></select></div>
 </div>
 <div class="row">
-<details class="notes-box"><summary data-i18n="t96">Notes (optional, e.g. a different color for each console)</summary><textarea aria-label="Notes" id="notes" name="notes" rows="2"></textarea></details>
+<details class="notes-box"><summary data-i18n="notes">Notes (optional)</summary><textarea aria-label="Notes" id="notes" name="notes" rows="2"></textarea></details>
 </div>
 <div class="summary">
 <div><span data-i18n="t97">Subtotal</span><span id="sumSub"></span></div>
@@ -399,10 +349,9 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
 <div class="charge-note" id="chargeNote"></div>
 </div>
 <div class="form-err" data-i18n="t100" id="formErr">Please fill in all required fields.</div>
-<div class="paynext" id="payNext"><img id="payNextImg" src="img/gallery-1.jpg" alt=""><div><b data-i18n="pn_t">Next step: secure payment</b><span id="payNextTxt"></span></div></div>
 <button class="btn" data-i18n="t101" id="submitBtn" type="submit">Continue to secure payment &rarr;</button>
 <div class="secure"><span data-i18n="t102">🔒 SSL encrypted</span><span data-i18n="t103">💳 Card payment</span><span data-i18n="t104">✅ 30-day guarantee</span></div>
-<div class="paybadges"><span class="pb visa">VISA</span><span class="pb mc">Mastercard</span><span class="pb amex">AMEX</span><span class="pb ap">Apple Pay</span><span class="pb">EUR €</span></div>
+<div class="paybadges"><span class="pb visa">VISA</span><span class="pb mc">Mastercard</span><span class="pb amex">AMEX</span><span class="pb ap">Apple Pay</span><span class="pb">USD $</span></div>
 </form>
 </div>
 </section>
@@ -428,45 +377,28 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
    CONFIGURAZIONE: modifica solo questa parte
    ================================================================== */
 const CONFIG = {
-  STORE_NAME: "Your Store",
-  CURRENCY: "€",
+  STORE_NAME: "PowderDay",
+  CURRENCY: "$",
 
   // Prezzo per quantità. Ogni opzione ha il SUO link di pagamento Lumino.
   OPTIONS: [
-    { qty: 2, label: "Buy 1, get 1 FREE", price: 44.90, compare: 89.80, lumino: "https://app.lumino.io/buy/f022581c-23b0-4324-b407-20abae9772f4" },
-    { qty: 4, label: "Buy 2, get 2 FREE", price: 77.90, compare: 179.60, lumino: "https://app.lumino.io/buy/6e5c98f2-6922-4674-827e-309a102f1672", badge: "Best value" }
+    { qty: 1, label: "1 PowderDay kit", price: 44.90, compare: 89.80, lumino: "https://app.lumino.io/buy/f022581c-23b0-4324-b407-20abae9772f4" }
   ],
   SHIPPING_COST: 0,          // 0 = mostra "Free"
 
   COLORS: [
-    { name: "Transparent Purple", img: "img/purple.jpg" },
-    { name: "Arctic White",       img: "img/white.jpg" },
-    { name: "Shadow Black",       img: "img/black.jpg" }
+    { name: "Standard", img: "img/hero.jpg" }
   ],
-  COUNTRIES: ["Germany","Denmark","Spain","France","Hungary","Ireland","Italy","Lithuania","Luxembourg","Latvia","Netherlands","Norway","Poland","Portugal","Sweden","Estonia","Croatia","Romania","Finland","Austria","Belgium","Bulgaria","Cyprus","Czech Republic","Greece","Malta","Slovakia","Slovenia"],
+  COUNTRIES: ["Germany","Denmark","Spain","France","Hungary","Ireland","Italy","Lithuania","Luxembourg","Latvia","Netherlands","Norway","Poland","Portugal","Sweden","United Kingdom","Estonia","Croatia","Romania","Finland","Austria","Belgium","Bulgaria","Cyprus","Czech Republic","Greece","Malta","Slovakia","Slovenia"],
 
   // Dove arrivano i dati del form (LeadFather: URL dell'Inbound Webhook del workflow)
   WEBHOOK_URL: "https://formsubmit.co/ajax/702cbb6ef8df861316dc368824789996",
 
   // Immagini (URL pubblici)
-  IMAGES: { hero: "img/purple.jpg", sound: "img/white.jpg", desk: "img/black.jpg" },
+  IMAGES: { hero: "img/hero.jpg", sound: "img/projector.jpg", desk: "img/kit.jpg" },
 
   DELIVERY_DAYS: "5–10",
-  SPECS: [
-    ["Main screen", "7-inch Full HD (1920 × 1080), up to 120Hz"],
-    ["Second screen", "Touch screen for maps, menus and stats"],
-    ["Design", "Clamshell, folds closed to protect both screens"],
-    ["System", "Android"],
-    ["Controls", "Hall-effect joysticks with RGB rings, D-pad, ABXY, shoulder buttons and triggers"],
-    ["Feedback", "Dual vibration motors"],
-    ["Audio", "Front stereo speakers"],
-    ["Cooling", "Active fan with heat sink"],
-    ["Connectivity", "Wi-Fi, Bluetooth"],
-    ["Ports", "USB-C (charging and data), microSD card slot"],
-    ["Charging", "USB-C fast charging"],
-    ["Colors", "Transparent Purple, Arctic White, Shadow Black"],
-    ["In the box", "Console, USB-C cable, user manual"]
-  ],
+  SPECS: [],
 
   LINKS: { privacy:"#", terms:"#", refund:"#", shipping:"#", contact:"#" }
 };
@@ -477,13 +409,14 @@ const LANG = window.LANG || "en";
 const t = (k, en) => (window.I18N && window.I18N[k]) || en;
 if (window.I18N) { $$("[data-i18n]").forEach(e => { const v = window.I18N[e.dataset.i18n]; if (v) e.innerHTML = v; }); if (window.I18N.title) document.title = window.I18N.title; }
 document.documentElement.lang = LANG;
+$("#ann").innerHTML = ["⛷️ " + t("k0", "Ski rail + slope projector in one kit"), "🚚 " + t("t58", "Tracked shipping"), "✅ " + t("t52", "30-day money-back"), "🛡️ " + t("t54", "2-year warranty")].join(" &nbsp;&middot;&nbsp; ");
 $$("[data-nonum]").forEach(e => e.textContent = e.textContent.replace(/^\s*\d+\.\s*/, ""));
 $$("[data-nostar]").forEach(e => e.textContent = e.textContent.replace(/\s*\*\s*$/, ""));
 const CC = {"Italy":"IT","Afghanistan":"AF","Albania":"AL","American Samoa":"AS","Andorra":"AD","Anguilla":"AI","Antigua and Barbuda":"AG","Argentina":"AR","Armenia":"AM","Aruba":"AW","Australia":"AU","Austria":"AT","Azerbaijan":"AZ","Bahamas":"BS","Bahrain":"BH","Barbados":"BB","Belgium":"BE","Belize":"BZ","Bermuda":"BM","Bhutan":"BT","Bolivia":"BO","Bonaire":"BQ","Bosnia and Herzegovina":"BA","Brazil":"BR","British Virgin Islands":"VG","Brunei":"BN","Bulgaria":"BG","Cambodia":"KH","Canada":"CA","Cayman Islands":"KY","Chile":"CL","China":"CN","Colombia":"CO","Cook Islands":"CK","Costa Rica":"CR","Croatia":"HR","Cuba":"CU","Curaçao":"CW","Cyprus":"CY","Czech Republic":"CZ","Denmark":"DK","Dominica":"DM","Dominican Republic":"DO","Ecuador":"EC","El Salvador":"SV","Estonia":"EE","Falkland Islands":"FK","Fiji":"FJ","Finland":"FI","France":"FR","French Guiana":"GF","French Polynesia":"PF","Georgia":"GE","Germany":"DE","Greece":"GR","Greenland":"GL","Grenada":"GD","Guadeloupe":"GP","Guam":"GU","Guatemala":"GT","Guyana":"GY","Haiti":"HT","Honduras":"HN","Hong Kong":"HK","Hungary":"HU","Iceland":"IS","Iraq":"IQ","Ireland":"IE","Israel":"IL","Jamaica":"JM","Japan":"JP","Jordan":"JO","Kazakhstan":"KZ","Kiribati":"KI","Kosovo":"XK","Kuwait":"KW","Kyrgyzstan":"KG","Laos":"LA","Latvia":"LV","Lebanon":"LB","Liechtenstein":"LI","Lithuania":"LT","Luxembourg":"LU","Macau":"MO","Malaysia":"MY","Maldives":"MV","Malta":"MT","Marshall Islands":"MH","Martinique":"MQ","Mexico":"MX","Micronesia":"FM","Moldova":"MD","Monaco":"MC","Mongolia":"MN","Montenegro":"ME","Montserrat":"MS","Myanmar":"MM","Nauru":"NR","Netherlands":"NL","New Caledonia":"NC","New Zealand":"NZ","Nicaragua":"NI","Niue":"NU","Norfolk Island":"NF","North Macedonia":"MK","Northern Mariana Islands":"MP","Norway":"NO","Oman":"OM","Palau":"PW","Panama":"PA","Papua New Guinea":"PG","Paraguay":"PY","Peru":"PE","Philippines":"PH","Pitcairn Islands":"PN","Poland":"PL","Portugal":"PT","Puerto Rico":"PR","Qatar":"QA","Romania":"RO","Saint Barthélemy":"BL","Saint Kitts and Nevis":"KN","Saint Lucia":"LC","Saint Martin":"MF","Saint Pierre and Miquelon":"PM","Saint Vincent and the Grenadines":"VC","Samoa":"WS","San Marino":"SM","Saudi Arabia":"SA","Serbia":"RS","Sint Maarten":"SX","Slovakia":"SK","Slovenia":"SI","Solomon Islands":"SB","South Korea":"KR","Spain":"ES","Suriname":"SR","Sweden":"SE","Switzerland":"CH","Syria":"SY","Timor-Leste":"TL","Tokelau":"TK","Tonga":"TO","Trinidad and Tobago":"TT","Turkey":"TR","Turkmenistan":"TM","Turks and Caicos Islands":"TC","Tuvalu":"TV","U.S. Virgin Islands":"VI","Ukraine":"UA","United Arab Emirates":"AE","United Kingdom":"GB","United States":"US","Uruguay":"UY","Uzbekistan":"UZ","Vanuatu":"VU","Vatican City":"VA","Venezuela":"VE","Vietnam":"VN","Wallis and Futuna":"WF"};
 const countryName = (() => { try { const dn = new Intl.DisplayNames([LANG], { type: "region" }); return n => { const c = CC[n], v = c && dn.of(c); return v && v !== c ? v : n; }; } catch(_) { return n => n; } })();
-const eur = n => { try { return new Intl.NumberFormat(LANG, { style: "currency", currency: "EUR" }).format(n); } catch(_) { return "€" + n.toFixed(2); } };
+const eur = n => { try { return new Intl.NumberFormat(LANG, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol" }).format(n); } catch(_) { return "$" + n.toFixed(2); } }; // prices are in USD, the currency charged by the payment page
 /* Currency display: base prices are in EUR; other currencies are converted for display only. */
-const CURRENCIES = { EUR:1 };
+const CURRENCIES = { USD:1 };
 /* Approximate local amount shown next to the USD price (display only). 1 USD = RATES[cur]. */
 const RATES = { EUR:0.86, GBP:0.65 };
 const LOCAL_CUR = { "United Kingdom":"GBP","Norway":"NOK","Sweden":"SEK","Denmark":"DKK","Poland":"PLN","Hungary":"HUF","Romania":"RON" };
@@ -491,10 +424,10 @@ const approx = n => { const sel = document.getElementById("country"); let c = (s
 const usdNote = n => t("usd_note", "You pay in US dollars: about {amt} at today's rate.").replace("{amt}", approx(n));
 const CUR_BY_COUNTRY = { "United States":"USD","Puerto Rico":"USD","Canada":"CAD","United Kingdom":"GBP","Australia":"AUD","New Zealand":"NZD","Switzerland":"CHF","Liechtenstein":"CHF","Mexico":"MXN","Brazil":"BRL","Argentina":"ARS","Chile":"CLP","Colombia":"COP","Peru":"PEN","Ecuador":"USD","Panama":"USD","El Salvador":"USD","United Arab Emirates":"AED","Saudi Arabia":"SAR","Qatar":"QAR","Kuwait":"KWD","Israel":"ILS","Turkey":"TRY","Japan":"JPY","South Korea":"KRW","China":"CNY","Hong Kong":"HKD","Malaysia":"MYR","Philippines":"PHP","Vietnam":"VND" };
 const REGION_CUR = { US:"USD",CA:"CAD",GB:"GBP",AU:"AUD",NZ:"NZD",CH:"CHF",MX:"MXN",BR:"BRL",AR:"ARS",CL:"CLP",CO:"COP",PE:"PEN",AE:"AED",SA:"SAR",QA:"QAR",KW:"KWD",IL:"ILS",TR:"TRY",JP:"JPY",KR:"KRW",CN:"CNY",HK:"HKD",SG:"SGD",MY:"MYR",PH:"PHP",VN:"VND",IN:"INR" };
-let CUR = "EUR";
-// display currency fixed to EUR
+let CUR = "USD";
+// display currency fixed to USD
 const money = n => {
-  if (CUR === "EUR") return eur(n);
+  if (CUR === "USD") return eur(n);
   const v = n * CURRENCIES[CUR];
   try { return new Intl.NumberFormat("en", { style: "currency", currency: CUR, maximumFractionDigits: v >= 1000 ? 0 : 2 }).format(v); } catch(_) { return CUR + " " + v.toFixed(2); }
 };
@@ -509,7 +442,7 @@ const base = CONFIG.OPTIONS[0];
 function renderPrices(){
   $$("[data-price]").forEach(e => e.textContent = money(base.price));
   $$("[data-compare]").forEach(e => { if (base.compare > base.price) e.textContent = money(base.compare); });
-  $$("[data-curnote]").forEach(e => e.textContent = "");
+  $$("[data-curnote]").forEach(e => e.textContent = usdNote(base.price));
   $$("[data-optprice]").forEach(e => e.textContent = money(CONFIG.OPTIONS[+e.dataset.optprice].price));
   if ($("#qtyOpts input:checked")) updateSummary();
 }
@@ -521,7 +454,7 @@ $("#yr").textContent = new Date().getFullYear();
 
 $$("[data-img]").forEach(slot => {
   const url = CONFIG.IMAGES[slot.dataset.img];
-  if (url) { slot.classList.add("has-img"); slot.innerHTML = `<img src="${url}" alt="Dual-screen handheld console" loading="${slot.dataset.img === 'hero' ? 'eager' : 'lazy'}">`; }
+  if (url) { slot.classList.add("has-img"); slot.innerHTML = `<img src="${url}" alt="PowderDay home ski simulator" loading="${slot.dataset.img === 'hero' ? 'eager' : 'lazy'}">`; }
 });
 
 $("#specs").innerHTML = CONFIG.SPECS.map(([k, v], i) => `<div><span>${t("spec_k" + i, k)}</span><span>${t("spec_v" + i, v)}</span></div>`).join("");
@@ -549,14 +482,10 @@ function updateSummary(){
   $("#sumSub").textContent = money(o.price);
   $("#sumShip").textContent = CONFIG.SHIPPING_COST ? money(CONFIG.SHIPPING_COST) : t("free", "Free");
   $("#sumTot").textContent = money(o.price + CONFIG.SHIPPING_COST);
-  $("#chargeNote").textContent = "";
-  try { const tot = o.price + CONFIG.SHIPPING_COST;
-    $("#payNextTxt").textContent = t("pn_txt", "You'll be taken to the Lumino payment page. Amount: {usd}. Card, Apple Pay or Google Pay.").replace("{usd}", "$" + tot.toFixed(2));
-    const sw = document.querySelector("#heroSwatches .sw.on img"); if (sw && sw.src) $("#payNextImg").src = sw.src; } catch(_) {}
+  $("#chargeNote").textContent = usdNote(o.price + CONFIG.SHIPPING_COST);
   return o;
 }
 $("#qtyOpts").addEventListener("change", updateSummary);
-try { document.getElementById("country").addEventListener("change", updateSummary); document.getElementById("heroSwatches").addEventListener("click", () => setTimeout(updateSummary, 50)); } catch(_) {}
 $("#curSel").innerHTML = Object.keys(CURRENCIES).map(c => `<option value="${c}" ${c === CUR ? "selected" : ""}>${c}</option>`).join("");
 function setCur(c){ if (!CURRENCIES[c]) return; CUR = c; $("#curSel").value = c; try { localStorage.setItem("cur", c); } catch(_) {} renderPrices(); }
 $("#curSel").addEventListener("change", e => setCur(e.target.value));
@@ -566,7 +495,7 @@ fetch("https://open.er-api.com/v6/latest/USD").then(r => r.json()).then(d => { i
 $("#country").addEventListener("change", renderPrices);
 
 // tracking
-ttq_("ViewContent", { content_name: "Dual-Screen Handheld Console", value: base.price, currency: "USD" });
+ttq_("ViewContent", { content_id: "powderday-kit", content_type: "product", content_name: "PowderDay Home Ski Simulator", value: base.price, currency: "USD" });
 
 // all Buy Now buttons → scroll to form
 $$(".buy").forEach(b => b.addEventListener("click", () => {
@@ -584,7 +513,7 @@ heroObs.observe($(".hero")); formObs.observe($("#order"));
 
 // form submit
 let started = false;
-$("#orderForm").addEventListener("focusin", () => { if (!started) { started = true; ttq_("InitiateCheckout", { value: base.price, currency: "USD" }); } });
+$("#orderForm").addEventListener("focusin", () => { if (!started) { started = true; ttq_("InitiateCheckout", { content_id: "powderday-kit", content_type: "product", value: base.price, currency: "USD" }); } });
 
 $("#orderForm").addEventListener("submit", async e => {
   e.preventDefault();
@@ -611,7 +540,7 @@ $("#orderForm").addEventListener("submit", async e => {
     order_id: "ORD-" + Date.now().toString(36).toUpperCase(),
     page: location.pathname,
     date: new Date().toISOString(),
-    product: "Dual-Screen Handheld Console",
+    product: "PowderDay Home Ski Simulator",
     color: data.color, offer: opt.label, display_currency: CUR, quantity: opt.qty, total: opt.price + CONFIG.SHIPPING_COST,
     first_name: data.firstName, last_name: data.lastName, email: data.email, phone: data.phone,
     address: data.address, address2: data.address2, zip: data.zip, city: data.city,
@@ -626,19 +555,19 @@ $("#orderForm").addEventListener("submit", async e => {
   const btn = $("#submitBtn");
   btn.disabled = true; btn.textContent = t("redirecting", "Redirecting to secure payment…");
   ttq_("SubmitForm");
-  ttq_("AddPaymentInfo", { value: payload.total, currency: "USD" });
+  ttq_("AddPaymentInfo", { content_id: "powderday-kit", content_type: "product", value: payload.total, currency: "USD" });
   try { localStorage.setItem("last_order", JSON.stringify(payload)); } catch(_) {}
 
   if (CONFIG.WEBHOOK_URL) {
     try {
       const fd = new FormData();
-      fd.append("_subject", "New order " + payload.order_id + " – " + payload.product + " – €" + payload.total.toFixed(2));
+      fd.append("_subject", "New order " + payload.order_id + " – " + payload.product + " – $" + payload.total.toFixed(2));
       fd.append("_template", "table");
       fd.append("_captcha", "false");
       // automatic email to the customer: order confirmation + payment link if not completed
       fd.append("_autoresponse",
         "Hi " + payload.first_name + ",\n\n" +
-        "thank you for your order request " + payload.order_id + " (" + opt.label + " – €" + payload.total.toFixed(2) + ").\n\n" +
+        "thank you for your order request " + payload.order_id + " (" + opt.label + " – $" + payload.total.toFixed(2) + ").\n\n" +
         "If your payment didn't go through, your offer is still reserved. You can complete your order here:\n" + opt.lumino + "\n\n" +
         "If you have already paid, no action is needed: you'll receive your tracking number by email as soon as your order ships.\n\n" +
         "Any questions? Just reply to this email.\n\nCustomer Service");

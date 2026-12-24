@@ -1,19 +1,15 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<script>
-(function(){var L=["bg","cs","da","de","el","en","es","et","fi","fr","ga","hr","hu","it","lt","lv","mt","nl","pl","pt","ro","sk","sl","sv"];var l=null;try{l=localStorage.getItem("lang")}catch(e){}
-if(!l||L.indexOf(l)<0){var n=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||"en"];l="en";for(var i=0;i<n.length;i++){var p=String(n[i]).toLowerCase().split("-")[0];if(L.indexOf(p)>=0){l=p;break;}}}
-window.LANG=l;window.LANGS=L;if(l!=="en")document.write('<script src="i18n/'+l+'.js"><\/script>');})();
-</script>
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>PowderDay Home Ski Simulator</title>
-<meta content="PowderDay home ski simulator: a ski rail with two foot platforms, a slope projector that puts a mountain view on your wall and a handheld remote, in one kit. Tracked shipping, 30-day money-back guarantee, 2-year warranty." name="description">
-<link href="https://fonts.googleapis.com" rel="preconnect">
-<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1e88e5">
+<title>Kids Rain Dome Umbrella</title>
+<meta name="description" content="Full-body rain dome umbrella for kids with a fun inflatable topper: Dino, Castle or Race Car. Keeps them dry from head to boots. Free tracked shipping, 30-day returns.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <!-- Meta Pixel -->
 <script>
 window.FB_PIXEL_ID = "1147170737775159";   // <- Meta pixel ID (empty = pixel off)
@@ -28,10 +24,11 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
   if (TT_PIXEL_ID) { ttq.load(TT_PIXEL_ID); ttq.page(); }
 }(window, document, 'ttq');
 </script>
+
 <style>
   :root{
-    --bg:#ffffff; --bg2:#f2f5fa; --card:#ffffff; --line:#dbe2ee;
-    --text:#14213d; --muted:#5b6880; --accent:#f26a1b; --accent2:#ff9248;
+    --bg:#ffffff; --bg2:#eef6ff; --card:#ffffff; --line:#d7e6f7;
+    --text:#14233b; --muted:#5a6b82; --accent:#1e88e5; --accent2:#ff8a1f;
     --ok:#22c55e; --radius:16px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -39,55 +36,61 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
   body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:84px}
   img{max-width:100%;display:block}
   .wrap{max-width:1080px;margin:0 auto;padding:0 16px}
-  h1,h2,h3{font-family:"Barlow Condensed",Inter,sans-serif;text-transform:uppercase;letter-spacing:.5px;line-height:1.05}
+  h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;letter-spacing:0;line-height:1.1}
   h2{font-size:clamp(30px,6vw,46px);margin-bottom:14px}
   h3{font-size:22px;margin-bottom:6px}
   section{padding:56px 0}
   .muted{color:var(--muted)}
   .accent{color:var(--accent)}
+  .designs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+  .designs .dz{display:flex;align-items:center;gap:8px;border:2px solid var(--line);background:var(--card);color:var(--text);border-radius:12px;padding:6px 12px 6px 6px;font-weight:600;font-size:14px;cursor:pointer}
+  .designs .dz img{width:38px;height:38px;object-fit:cover;border-radius:8px}
+  .designs .dz.on{border-color:var(--accent);box-shadow:0 0 0 3px rgba(30,136,229,.15)}
 
   /* announcement */
-  .announce{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;font-size:13px;font-weight:600;text-align:center;padding:9px 12px}
+  .announce{background:linear-gradient(90deg,var(--accent2),var(--accent),var(--accent2));color:#fff;font-size:13px;font-weight:600;text-align:center;padding:9px 12px}
 
   /* buttons */
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:460px;padding:18px 24px;border:0;border-radius:14px;cursor:pointer;
-       background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;font-family:"Barlow Condensed",sans-serif;font-size:24px;font-weight:800;letter-spacing:1px;text-transform:uppercase;text-decoration:none;
-       box-shadow:0 10px 30px rgba(106,63,214,.30);transition:transform .15s ease, box-shadow .15s ease;animation:pulse 2.4s infinite}
-  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(106,63,214,.45)}
+       background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;font-family:Inter,sans-serif;font-size:19px;font-weight:700;letter-spacing:.3px;text-decoration:none;
+       box-shadow:0 10px 30px rgba(229,20,31,.30);transition:transform .15s ease, box-shadow .15s ease;animation:pulse 2.4s infinite}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(229,20,31,.45)}
   .btn:active{transform:translateY(0)}
-  @keyframes pulse{0%,100%{box-shadow:0 10px 30px rgba(106,63,214,.30)}50%{box-shadow:0 10px 42px rgba(106,63,214,.50)}}
+  @keyframes pulse{0%,100%{box-shadow:0 10px 30px rgba(229,20,31,.30)}50%{box-shadow:0 10px 42px rgba(229,20,31,.50)}}
   .btn-sub{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
   .center{text-align:center}
   .cta-block{display:flex;flex-direction:column;align-items:center;margin-top:28px}
 
   /* image slots */
-  .img-slot{position:relative;border-radius:var(--radius);overflow:hidden;background:radial-gradient(circle at 30% 20%,#faf8ff,#ebe3fb 70%);border:1px solid var(--line);aspect-ratio:1/1}
-  .img-slot img{width:100%;height:100%;object-fit:contain;background:#fff;padding:12px}
-  .img-slot.has-img{background:#fff}
+  .img-slot{position:relative;border-radius:var(--radius);overflow:hidden;background:#f3f8fe;border:1px solid var(--line);aspect-ratio:3/4}
+  .img-slot img{width:100%;height:100%;object-fit:cover}
+  .img-slot.has-img{background:#f3f8fe}
   .hero .img-slot{aspect-ratio:1/1}
   .swatches{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
-  .sw{flex:1 1 0;min-width:70px;border:2px solid var(--line);border-radius:12px;background:#fff;padding:6px;cursor:pointer;text-align:center;font:inherit;font-size:12px;font-weight:600;color:var(--text);transition:border-color .15s}
+  .sw{flex:1 1 0;min-width:70px;border:2px solid var(--line);border-radius:12px;background:var(--card);padding:6px;cursor:pointer;text-align:center;font:inherit;font-size:12px;font-weight:600;color:var(--text);transition:border-color .15s}
   .sw img{width:100%;aspect-ratio:3/2;object-fit:contain;display:block;margin-bottom:4px}
-  .sw.on{border-color:var(--accent);background:rgba(154,107,255,.08)}
+  #gallery .sw{min-width:54px;padding:3px}
+  #gallery .sw img{aspect-ratio:1/1;object-fit:cover;margin:0;border-radius:8px}
+  .sw.on{border-color:var(--accent);background:rgba(229,20,31,.08)}
   .color-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:12px}
   @media(min-width:760px){.color-opts{grid-template-columns:repeat(4,1fr)}}
-  .img-slot .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#a79fbd;font-size:14px}
+  .img-slot .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#9aa6b4;font-size:14px}
 
   /* hero */
   .hero{padding:28px 0 48px}
   .hero-grid{display:grid;gap:28px}
   .rating{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;margin-bottom:14px}
-  .hero h1{font-size:clamp(40px,9vw,64px);margin-bottom:14px}
-  .hero p.lead{font-size:17px;color:#3a3350;margin-bottom:18px}
+  .hero h1{font-size:clamp(32px,7vw,52px);margin-bottom:14px}
+  .hero p.lead{font-size:17px;color:var(--muted);margin-bottom:18px}
   .price-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-  .price{font-family:"Barlow Condensed",sans-serif;font-size:44px;font-weight:800}
+  .price{font-family:Montserrat,sans-serif;font-size:44px;font-weight:800}
   .compare{font-size:20px;color:var(--muted);text-decoration:line-through}
   .save{background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px}
   .checks{list-style:none;display:grid;gap:9px;margin-bottom:22px}
   .checks li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
   .checks li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:rgba(34,197,94,.15);color:var(--ok);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
   .trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px;max-width:460px}
-  .trust-row div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;color:#3a3350}
+  .trust-row div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;color:var(--muted)}
   .trust-row span{display:block;font-size:20px;margin-bottom:2px}
 
   /* problem */
@@ -98,22 +101,22 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
 
   /* features */
   .feat-grid{display:grid;gap:14px;margin-top:26px}
-  .feat{box-shadow:0 4px 18px rgba(60,45,25,.05);background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .feat{box-shadow:0 4px 18px rgba(20,35,59,.08);background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
   .feat .ico{font-size:30px;margin-bottom:10px}
   .feat p{color:var(--muted);font-size:15px}
 
   /* split */
   .split{display:grid;gap:26px;align-items:center}
-  .split p{color:#3a3350;font-size:17px;margin-bottom:12px}
+  .split p{color:var(--muted);font-size:17px;margin-bottom:12px}
 
   /* compare table */
   .cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:15px}
   .cmp th,.cmp td{padding:14px 12px;border-bottom:1px solid var(--line);text-align:center}
   .cmp tr:last-child td{border-bottom:0}
   .cmp td:first-child,.cmp th:first-child{text-align:left}
-  .cmp th{font-family:"Barlow Condensed",sans-serif;font-size:18px;text-transform:uppercase}
-  .cmp .us{background:rgba(154,107,255,.14)}
-  .y{color:var(--ok);font-weight:800;font-size:18px}.n{color:#a79fbd;font-weight:800;font-size:18px}
+  .cmp th{font-family:Montserrat,sans-serif;font-size:17px}
+  .cmp .us{background:rgba(229,20,31,.14)}
+  .y{color:var(--ok);font-weight:800;font-size:18px}.n{color:#b8c2cf;font-weight:800;font-size:18px}
 
   /* specs */
   .specs{display:grid;gap:0;margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
@@ -143,39 +146,38 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
   .order-card h3{margin:22px 0 12px;font-size:20px}
   .order-card h3:first-child{margin-top:0}
   .row{display:grid;gap:12px;margin-bottom:12px}
-  label{display:block;font-size:13px;font-weight:600;color:#3a3350;margin-bottom:6px}
-  input,select,textarea{width:100%;background:#ffffff;border:1px solid var(--line);border-radius:12px;color:var(--text);font:inherit;font-size:16px;padding:14px;outline:none;transition:border-color .15s}
+  label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:6px}
+  input,select,textarea{width:100%;background:#fff;border:1px solid var(--line);border-radius:12px;color:var(--text);font:inherit;font-size:16px;padding:14px;outline:none;transition:border-color .15s}
   input:focus,select:focus,textarea:focus{border-color:var(--accent)}
   input.err,select.err{border-color:#ef4444}
   .qty-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   .qty-opts label{margin:0;cursor:pointer;border:2px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:2px;transition:border-color .15s}
   .qty-opts input{display:none}
-  .qty-opts label:has(input:checked){border-color:var(--accent);background:rgba(154,107,255,.12)}
+  .qty-opts label:has(input:checked){border-color:var(--accent);background:rgba(229,20,31,.12)}
   .qty-opts b{font-size:16px}
   .qty-opts small{color:var(--muted)}
   .summary{border-top:1px dashed var(--line);margin-top:18px;padding-top:16px;display:grid;gap:8px;font-size:15px}
   .summary div{display:flex;justify-content:space-between}
-  .summary .tot{font-family:"Barlow Condensed",sans-serif;font-size:28px;font-weight:800}
+  .summary .tot{font-family:Montserrat,sans-serif;font-size:28px;font-weight:800}
   .consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);margin:16px 0}
   .consent input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--accent)}
-  .consent a{color:#3a3350}
-  .form-err{display:none;background:#fef2f2;border:1px solid #ef4444;color:#b91c1c;border-radius:12px;padding:12px;font-size:14px;margin-bottom:12px}
+  .consent a{color:var(--muted)}
+  .form-err{display:none;background:rgba(239,68,68,.12);border:1px solid #ef4444;color:#b91c1c;border-radius:12px;padding:12px;font-size:14px;margin-bottom:12px}
+  .paynext{display:flex;gap:12px;align-items:center;border:1px solid var(--line,#e5e5ea);border-radius:12px;padding:10px 12px;margin:12px 0 10px;background:rgba(0,0,0,.02)}
+  .paynext img{width:52px;height:52px;object-fit:cover;border-radius:8px;flex:none}
+  .paynext b{display:block;font-size:13.5px;margin-bottom:2px}
+  .paynext span{display:block;font-size:12.5px;color:var(--muted);line-height:1.4}
   .secure{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:12px;color:var(--muted)}
   .order .btn{max-width:none}
 
   /* sticky bar */
-  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:12px 16px;display:flex;align-items:center;gap:14px;transform:translateY(110%);transition:transform .25s ease}
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(11,11,13,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:12px 16px;display:flex;align-items:center;gap:14px;transform:translateY(110%);transition:transform .25s ease}
   .sticky.show{transform:translateY(0)}
   .sticky .sp{flex:none}
-  .sticky .sp b{font-family:"Barlow Condensed",sans-serif;font-size:26px;display:block;line-height:1}
+  .sticky .sp b{font-family:Montserrat,sans-serif;font-size:26px;display:block;line-height:1}
   .sticky .sp s{color:var(--muted);font-size:13px}
-  .sticky .btn{padding:14px 18px;font-size:20px;animation:none}
+  .sticky .btn{padding:14px 18px;font-size:17px;animation:none}
 
-  .cur-bar{display:flex;justify-content:flex-end;align-items:center;gap:8px;max-width:1080px;margin:0 auto;padding:8px 16px 0;font-size:13px;color:var(--muted)}
-  .cur-bar select{width:auto;padding:6px 10px;font-size:14px;border-radius:10px}
-  .cur-note{font-size:12.5px;color:var(--muted);margin:-10px 0 16px}
-  .charge-note{font-size:12.5px;color:var(--muted);text-align:right}
-  .charge-note:empty,.cur-note:empty{display:none}
   footer{border-top:1px solid var(--line);padding:30px 0 40px;text-align:center;font-size:13px;color:var(--muted)}
   footer a{color:var(--muted);margin:0 8px}
 
@@ -192,246 +194,294 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
     .sticky{justify-content:center}
     .sticky .btn{max-width:320px}
   }
-  @media(max-width:420px){.cmp{font-size:13px}.cmp th,.cmp td{padding:10px 6px}.cmp th{font-size:15px}}
-  #curSel,label[for=curSel]{display:none}
   .paybox{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:16px 0 4px;background:var(--bg2);font-size:14px;color:var(--text)}
   .paybox b{display:block;margin-bottom:4px}
   .paybadges{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:10px}
-  .pb{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 9px;font-weight:800;font-size:12px;letter-spacing:.3px;color:#1a1f36}
+  .pb{border:1px solid #ddd;background:#fff;border-radius:6px;padding:4px 9px;font-weight:800;font-size:12px;letter-spacing:.3px;color:#1a1f36}
   .pb.visa{color:#1a1f71;font-style:italic}.pb.mc{color:#eb001b}.pb.ap{color:#000}.pb.amex{color:#fff;background:#2e77bc;border-color:#2e77bc}
-.steps{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-size:14px}.steps span{display:flex;align-items:center;gap:7px;opacity:.55}.steps span.on{opacity:1}.steps i{font-style:normal;font-weight:800;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;border:2px solid currentColor;font-size:12px}.steps span.on i{background:var(--accent);border-color:var(--accent);color:#fff}.steps em{flex:1;height:2px;background:currentColor;opacity:.2}.notes-box summary{cursor:pointer;font-size:14px;opacity:.8;padding:4px 0}.notes-box textarea{margin-top:8px;width:100%}
+  .accent{text-shadow:0 0 24px rgba(229,20,31,.35)}
+  select option{background:#fff;color:#14233b}
+  .img-slot[data-img=size]{background:#fff}
 </style>
-</head>
-<body>
-<div class="announce" id="ann"></div>
-<div class="cur-bar"><label data-i18n="t1" for="curSel" style="margin:0" hidden>Currency</label><select aria-label="Currency" hidden id="curSel"></select><label for="langSel" style="margin:0 0 0 6px">🌐</label><select aria-label="Language" id="langSel"></select></div>
+</head><body>
+
+<div class="announce">☔ 2 umbrellas, save $11.90 &nbsp;·&nbsp; 🚚 Free tracked shipping &nbsp;·&nbsp; ✅ 30-day returns</div>
+
 <!-- ============ HERO ============ -->
 <header class="hero">
-<div class="wrap hero-grid">
-<div><div class="img-slot" data-img="hero"></div><div class="swatches" id="heroSwatches" style="display:none"></div></div>
-<div>
-<div class="rating">⛷️ <span data-i18n="t2">Indoor ski simulation</span></div>
-<h1><span data-i18n="h1a">A mountain view,</span><br><span class="accent" data-i18n="h1b">indoors.</span></h1>
-<p class="lead" data-i18n="t4">PowderDay brings the slopes into your living room: a ski rail with two foot platforms, a projector that puts a mountain view on your wall and a handheld remote, all in one kit.</p>
-<div class="price-row">
-<span class="price" data-price></span>
-<span class="compare" data-compare></span>
-<span class="save" data-save></span>
-</div>
-<p class="cur-note" data-curnote></p>
-<ul class="checks">
-<li data-i18n="t5">Ski rail with two paired foot platforms</li>
-<li data-i18n="t6">Slope projector: a mountain view on your wall</li>
-<li data-i18n="t7">Handheld remote included</li>
-<li data-i18n="t8">Rail and projector made to be used together, indoors</li>
-</ul>
-<button class="btn buy" data-cta="hero" data-i18n="t9">Buy now &rarr;</button>
-<div class="trust-row">
-<div data-i18n="t10"><span>🚚</span>Tracked shipping</div>
-<div data-i18n="t11"><span>&larrhk;️</span>30-day returns</div>
-<div data-i18n="t12"><span>🔒</span>Secure checkout</div>
-</div>
-</div>
-</div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="img-slot" data-img="hero"></div>
+      <div class="swatches" id="gallery">
+        <button class="sw on" data-src="rain/img/duo.jpg"><img src="rain/img/t-duo.jpg" alt="Two kids under the dino and castle rain domes"></button>
+        <button class="sw" data-src="rain/img/dino-kid.jpg"><img src="rain/img/t-dino-kid.jpg" alt="Boy jumping in a puddle under the dino rain dome"></button>
+        <button class="sw" data-src="rain/img/castle-kid.jpg"><img src="rain/img/t-castle-kid.jpg" alt="Girl under the pink castle rain dome"></button>
+        <button class="sw" data-src="rain/img/racecar-kid.jpg"><img src="rain/img/t-racecar-kid.jpg" alt="Boy running under the race car rain dome"></button>
+        <button class="sw" data-src="rain/img/dino.jpg"><img src="rain/img/t-dino.jpg" alt="Dino rain dome umbrella"></button>
+      </div>
+    </div>
+    <div>
+      <div class="rating">☔ Dry from head to boots · 3 fun designs</div>
+      <h1>Rainy days just became<br><span class="accent">their favourite days.</span></h1>
+      <p class="lead">A full-body rain dome for kids: a clear curtain drops all the way to the ground, so rain stays out from head to boots, and a soft inflatable topper turns every walk into an adventure. Pick the Dino, the Castle or the Race Car.</p>
+      <div class="price-row">
+        <span class="price" data-price></span>
+        <span class="compare" data-compare></span>
+        <span class="save" data-save></span>
+      </div>
+      <div class="designs" id="heroDesigns"><button type="button" class="dz on" data-d="dino"><img src="rain/img/t-dino.jpg" alt="Dino rain dome">🦖 Dino</button><button type="button" class="dz" data-d="castle"><img src="rain/img/t-castle.jpg" alt="Castle rain dome">🏰 Castle</button><button type="button" class="dz" data-d="racecar"><img src="rain/img/t-racecar.jpg" alt="Race Car rain dome">🏎️ Race Car</button></div>
+      <ul class="checks">
+        <li>Clear full-length curtain: dry from head to boots</li>
+        <li>Soft inflatable topper: Dino, Castle or Race Car</li>
+        <li>See-through all around, so kids see where they walk</li>
+        <li>Light, easy grip handle sized for little hands</li>
+      </ul>
+      <button class="btn buy" data-cta="hero">Buy now →</button>
+      <div class="trust-row">
+        <div><span>🚚</span>Free shipping</div>
+        <div><span>↩️</span>30-day returns</div>
+        <div><span>🔒</span>Secure checkout</div>
+      </div>
+    </div>
+  </div>
 </header>
+
+<!-- ============ PROBLEM ============ -->
+<section class="problem">
+  <div class="wrap center">
+    <h2>Rainy school runs, sorted</h2>
+    <p class="muted">Sound familiar?</p>
+    <div class="pain-grid" style="text-align:left">
+      <div class="pain"><b>💦</b>A normal umbrella and they still arrive soaked from the knees down</div>
+      <div class="pain"><b>😩</b>Kids who refuse to go out when it rains</div>
+      <div class="pain"><b>🎒</b>Wet backpacks, wet books, wet shoes</div>
+      <div class="pain"><b>🎁</b>Looking for a gift they'll actually use (and love)</div>
+    </div>
+    <div class="cta-block">
+      <button class="btn buy" data-cta="problem">Keep them dry →</button>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FEATURES ============ -->
-<section style="background:var(--bg2)">
-<div class="wrap center">
-<h2 data-i18n="t20">The complete PowderDay setup</h2>
-<p class="muted" data-i18n="t21">Everything you need to ski at home, in one box.</p>
-<div class="feat-grid" style="text-align:left">
-<div class="feat"><div class="ico">⛷️</div><h3 data-i18n="t22">Ski simulator rail</h3><p data-i18n="t23">A silver rail with two paired foot platforms: step on and glide from side to side.</p></div>
-<div class="feat"><div class="ico">📽️</div><h3 data-i18n="t24">Slope projector</h3><p data-i18n="t25">A navy dome that projects a mountain view onto the wall in front of the rail.</p></div>
-<div class="feat"><div class="ico">🎛️</div><h3 data-i18n="t26">Handheld remote</h3><p data-i18n="t27">A handheld remote in the matching PowderDay design.</p></div>
-<div class="feat"><div class="ico">🏠</div><h3 data-i18n="t28">Made for indoors</h3><p data-i18n="t29">Rail and projector are used together in your living room, whatever the weather outside.</p></div>
-</div>
-<div class="cta-block">
-<button class="btn buy" data-cta="features" data-i18n="t9">Buy now &rarr;</button>
-</div>
-</div>
-</section>
-<!-- ============ SPLIT: SETUP ============ -->
 <section>
-<div class="wrap split">
-<div class="img-slot" data-img="sound"></div>
-<div>
-<h2 data-i18n="t34">From box to mountain view</h2>
-<p data-i18n="t35">Clear a floor area with room around the rail, then place the projector facing a clear wall in front of it.</p>
-<p data-i18n="t36">Follow the included instructions for placement and clearance, then step on and enjoy the view.</p>
-<button class="btn buy" data-cta="setup" data-i18n="t37" style="margin-top:10px">Get yours now &rarr;</button>
-</div>
-</div>
+  <div class="wrap center">
+    <h2>Not just an umbrella. <span class="accent">A rain adventure.</span></h2>
+    <p class="muted">Protection, fun and a big smile in one.</p>
+    <div class="feat-grid" style="text-align:left">
+      <div class="feat"><div class="ico">☔</div><h3>Full-body cover</h3><p>The clear curtain reaches the ground and keeps rain off clothes, backpack and legs.</p></div>
+      <div class="feat"><div class="ico">👀</div><h3>See-through all around</h3><p>Transparent on every side, so kids can see the path, the puddles and you.</p></div>
+      <div class="feat"><div class="ico">🎈</div><h3>Soft inflatable topper</h3><p>A friendly Dino, a princess Castle or a Race Car sits on top of the dome.</p></div>
+      <div class="feat"><div class="ico">✋</div><h3>Kid-sized handle</h3><p>A light frame and an easy-grip handle sized for little hands.</p></div>
+      <div class="feat"><div class="ico">🟢</div><h3>Coloured hem</h3><p>A bright coloured band at the bottom makes kids easy to spot on grey days.</p></div>
+      <div class="feat"><div class="ico">🎁</div><h3>The gift they'll use</h3><p>Birthdays, holidays or the first day of school: a gift that comes out every rainy day.</p></div>
+    </div>
+  </div>
 </section>
-<!-- ============ SPLIT: IN THE BOX ============ -->
+
+<!-- ============ GALLERY ============ -->
 <section style="background:var(--bg2)">
-<div class="wrap split rev">
-<div class="img-slot" data-img="desk"></div>
-<div>
-<h2 data-i18n="t38">What's in the box</h2>
-<p data-i18n="t39">One silver ski rail with two paired foot platforms, one navy slope projector and one handheld remote.</p>
-</div>
-</div>
+  <div class="wrap">
+    <div class="split">
+      <div class="img-slot" data-img="dino" style="aspect-ratio:1/1"></div>
+      <div>
+        <h2>Puddles? <span class="accent">Bring them on.</span></h2>
+        <p>Jump, splash and stomp: the dome keeps them covered while they play. No more soaked trousers or wet socks after the walk to school.</p>
+        <p>The transparent curtain lets them see everything around them, so they can walk safely next to you.</p>
+      </div>
+    </div>
+    <div class="split rev" style="margin-top:36px">
+      <div class="img-slot" data-img="duo" style="aspect-ratio:1/1"></div>
+      <div>
+        <h2>One for each <span class="accent">little adventurer</span></h2>
+        <p>Brothers, sisters, cousins or best friends: pick a different design for each one with the 2-umbrella offer and save $11.90.</p>
+      </div>
+    </div>
+    <div class="cta-block">
+      <button class="btn buy" data-cta="gallery">Get yours →</button>
+    </div>
+  </div>
 </section>
-<!-- ============ BOX PHOTO ============ -->
+
+<!-- ============ COMPARE ============ -->
 <section>
-<div class="wrap">
-<img src="img/box.jpg" alt="PowderDay home ski simulator box" loading="lazy" width="1280" height="956" style="width:100%;height:auto;border-radius:16px;border:1px solid var(--line)">
-<div id="specs" hidden></div>
-</div>
+  <div class="wrap">
+    <h2 class="center">Why it beats a normal umbrella</h2>
+    <table class="cmp">
+      <tr><th></th><th class="us">Rain dome</th><th>Normal kids umbrella</th></tr>
+      <tr><td>Keeps legs and backpack dry</td><td class="us y">✓</td><td class="n">✕</td></tr>
+      <tr><td>Clear view all around</td><td class="us y">✓</td><td class="n">✕</td></tr>
+      <tr><td>Fun inflatable topper</td><td class="us y">✓</td><td class="n">✕</td></tr>
+      <tr><td>Kids actually want to use it</td><td class="us y">✓</td><td class="n">✕</td></tr>
+      <tr><td>Wow-effect gift</td><td class="us y">✓</td><td class="n">✕</td></tr>
+    </table>
+    <div class="cta-block">
+      <button class="btn buy" data-cta="compare">Buy now →</button>
+    </div>
+  </div>
 </section>
+
+<!-- ============ SPECS ============ -->
+<section style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="center">Specifications</h2>
+    <div class="split" style="margin-top:22px">
+      <div class="img-slot" data-img="product" style="aspect-ratio:1/1"></div>
+      <div class="specs" id="specs" style="margin-top:0"></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ GUARANTEES ============ -->
-<section style="background:var(--bg2)">
-<div class="wrap">
-<h2 class="center" data-i18n="t51">Order with <span class="accent">zero risk</span></h2>
-<div class="guar-grid">
-<div class="guar"><div class="ico">✅</div><div><h3 data-i18n="t52">30-day money-back</h3><p data-i18n="t53">Not happy with it? Return it within 30 days of delivery for a full refund.</p></div></div>
-<div class="guar"><div class="ico">🛡️</div><div><h3 data-i18n="t54">2-year warranty</h3><p data-i18n="t55">Covered by the 2-year legal guarantee of conformity under EU consumer law.</p></div></div>
-<div class="guar"><div class="ico">🔄</div><div><h3 data-i18n="t56">Fast replacement</h3><p data-i18n="t57">Arrived damaged or faulty? We send you a replacement at no extra cost.</p></div></div>
-<div class="guar"><div class="ico">🚚</div><div><h3 data-i18n="t58">Tracked shipping</h3><p data-i18n="t59">Tracking number by email as soon as it ships. Delivery in <span data-delivery></span> business days.</p></div></div>
-<div class="guar"><div class="ico">🔒</div><div><h3 data-i18n="t60">Secure payment</h3><p data-i18n="t61">Encrypted checkout. We never store your card details.</p></div></div>
-<div class="guar"><div class="ico">💬</div><div><h3 data-i18n="t62">Real support</h3><p data-i18n="t63">Our team answers by email within 24 business hours.</p></div></div>
-</div>
-<div class="cta-block">
-<button class="btn buy" data-cta="guarantee" data-i18n="t64">Buy now, risk-free &rarr;</button>
-</div>
-</div>
-</section>
-<!-- ============ FAQ ============ -->
 <section>
-<div class="wrap" style="max-width:760px">
-<h2 class="center" data-i18n="t65">FAQ</h2>
-<div class="faq">
-<details><summary data-i18n="q1">Is it just a projector?</summary><p data-i18n="a1">No. It's a kit with a separate ski rail, a slope projector and a handheld remote.</p></details>
-<details><summary data-i18n="q2">What's included in the kit?</summary><p data-i18n="t39">One silver ski rail with two paired foot platforms, one navy slope projector and one handheld remote.</p></details>
-<details><summary data-i18n="q3">How much space do I need?</summary><p data-i18n="a3">A clear floor area with room around the rail and a clear wall in front of it for the projection. Follow the included instructions for placement and clearance.</p></details>
-<details><summary data-i18n="t76">How long does delivery take?</summary><p data-i18n="t77">Your order ships with tracking and arrives in <span data-delivery></span> business days. You'll get the tracking number by email.</p></details>
-<details><summary data-i18n="t78">What if I don't like it?</summary><p data-i18n="t79">You have 30 days from delivery to return it for a full refund. Just email us and we'll guide you through it.</p></details>
-</div>
-</div>
+  <div class="wrap">
+    <h2 class="center">Order with <span class="accent">confidence</span></h2>
+    <div class="guar-grid">
+      <div class="guar"><div class="ico">✅</div><div><h3>30-day returns</h3><p>Return it within 30 days of delivery, unused and in its original packaging, for a full refund.</p></div></div>
+      <div class="guar"><div class="ico">🛡️</div><div><h3>Quality checked</h3><p>Every umbrella is checked before shipping. If it arrives damaged, we replace it.</p></div></div>
+      <div class="guar"><div class="ico">🎁</div><div><h3>Perfect gift</h3><p>Choose a different design for each child with the 2-umbrella offer.</p></div></div>
+      <div class="guar"><div class="ico">🚚</div><div><h3>Free tracked shipping</h3><p>Tracking number by email as soon as it ships. Delivery in <span data-delivery></span> business days.</p></div></div>
+      <div class="guar"><div class="ico">🔒</div><div><h3>Secure payment</h3><p>Encrypted checkout. We never store your card details.</p></div></div>
+      <div class="guar"><div class="ico">💬</div><div><h3>Customer support</h3><p>Questions about your order? Our team answers within 24 business hours.</p></div></div>
+    </div>
+    <div class="cta-block">
+      <button class="btn buy" data-cta="guarantee">Buy now →</button>
+    </div>
+  </div>
 </section>
+
+<!-- ============ FAQ ============ -->
+<section style="background:var(--bg2)">
+  <div class="wrap" style="max-width:760px">
+    <h2 class="center">FAQ</h2>
+    <div class="faq">
+      <details><summary>What age is it for?</summary><p>It's designed for children of about 3 to 8 years old. Always supervise young children near roads.</p></details>
+      <details><summary>Does it really keep them dry?</summary><p>Yes: the clear curtain hangs down close to the ground, so the rain stays off their clothes, backpack and legs.</p></details>
+      <details><summary>Can they see through it?</summary><p>Yes, the curtain is fully transparent all around.</p></details>
+      <details><summary>Does the topper need to be inflated?</summary><p>Yes, the soft topper inflates in a minute by mouth or with a small pump, and can be deflated to store it.</p></details>
+      <details><summary>Can I choose a different design for each umbrella?</summary><p>Yes. With the 2-umbrella offer you choose the design of each umbrella in the order form.</p></details>
+      <details><summary>How long does delivery take?</summary><p>Your order ships with tracking and arrives in <span data-delivery></span> business days. You'll get the tracking number by email.</p></details>
+      <details><summary>What's your return policy?</summary><p>You have 30 days from delivery to return it unused and in its original packaging for a full refund.</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- ============ ORDER FORM ============ -->
 <section class="order" id="order">
-<div class="wrap">
-<h2 class="center" data-i18n="t80">Complete your order</h2>
-<p class="center muted" data-i18n="t81">Fill in your shipping details, then continue to secure payment.</p>
-<form class="order-card" id="orderForm" novalidate>
-<div class="steps"><span class="on"><i>1</i><b data-i18n="t98">Shipping</b></span><em></em><span><i>2</i><b data-i18n="t103">💳 Card payment</b></span></div>
-<h3 data-i18n="t82" data-nonum>1. Choose your option</h3>
-<div class="color-opts" id="colorOpts" style="display:none"></div>
-<input id="color" name="color" type="hidden">
-<div class="qty-opts" id="qtyOpts"></div>
-<h3 data-i18n="t89" data-nonum>3. Shipping address</h3>
-<div class="row two">
-<div><label data-i18n="t85" for="firstName">First name *</label><input autocomplete="given-name" id="firstName" name="firstName" required></div>
-<div><label data-i18n="t86" for="lastName">Last name *</label><input autocomplete="family-name" id="lastName" name="lastName" required></div>
-</div>
-<div class="row two">
-<div><label data-i18n="t87" for="email">Email *</label><input autocomplete="email" id="email" inputmode="email" name="email" required type="email"></div>
-<div><label data-i18n="t88" data-nostar for="phone">Phone *</label><input autocomplete="tel" id="phone" inputmode="tel" name="phone" type="tel"></div>
-</div>
-<div class="row">
-<div><label data-i18n="t90" for="address">Street address and number *</label><input autocomplete="address-line1" id="address" name="address" required></div>
-</div>
-<div class="row two">
-<div><label data-i18n="t92" for="zip">Postal code *</label><input autocomplete="postal-code" id="zip" name="zip" required></div>
-<div><label data-i18n="t93" for="city">City *</label><input autocomplete="address-level2" id="city" name="city" required></div>
-</div>
-<div class="row">
-<div><label data-i18n="t95" for="country">Country *</label><select autocomplete="country-name" id="country" name="country" required></select></div>
-</div>
-<div class="row">
-<details class="notes-box"><summary data-i18n="notes">Notes (optional)</summary><textarea aria-label="Notes" id="notes" name="notes" rows="2"></textarea></details>
-</div>
-<div class="summary">
-<div><span data-i18n="t97">Subtotal</span><span id="sumSub"></span></div>
-<div><span data-i18n="t98">Shipping</span><span id="sumShip"></span></div>
-<div class="tot"><span data-i18n="t99">Total</span><span id="sumTot"></span></div>
-<div class="charge-note" id="chargeNote"></div>
-</div>
-<div class="form-err" data-i18n="t100" id="formErr">Please fill in all required fields.</div>
-<button class="btn" data-i18n="t101" id="submitBtn" type="submit">Continue to secure payment &rarr;</button>
-<div class="secure"><span data-i18n="t102">🔒 SSL encrypted</span><span data-i18n="t103">💳 Card payment</span><span data-i18n="t104">✅ 30-day guarantee</span></div>
-<div class="paybadges"><span class="pb visa">VISA</span><span class="pb mc">Mastercard</span><span class="pb amex">AMEX</span><span class="pb ap">Apple Pay</span><span class="pb">USD $</span></div>
-</form>
-</div>
+  <div class="wrap">
+    <h2 class="center">Complete your order</h2>
+    <p class="center muted">Fill in your shipping details, then continue to secure payment.</p>
+
+    <form class="order-card" id="orderForm" novalidate>
+      <h3>1. Choose your offer</h3>
+      <div class="qty-opts" id="qtyOpts"></div>
+
+      <div class="row two" id="designRow">
+        <div><label for="design1">Design *</label><select id="design1" name="design1" required><option value="Dino">🦖 Dino</option><option value="Castle">🏰 Castle</option><option value="Race Car">🏎️ Race Car</option></select></div>
+        <div id="design2Box" style="display:none"><label for="design2">Design of the 2nd umbrella *</label><select id="design2" name="design2"><option value="Dino">🦖 Dino</option><option value="Castle">🏰 Castle</option><option value="Race Car">🏎️ Race Car</option></select></div>
+      </div>
+
+      <h3>2. Contact</h3>
+      <div class="row two">
+        <div><label for="firstName">First name *</label><input id="firstName" name="firstName" autocomplete="given-name" required></div>
+        <div><label for="lastName">Last name *</label><input id="lastName" name="lastName" autocomplete="family-name" required></div>
+      </div>
+      <div class="row two">
+        <div><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
+        <div><label for="phone">Phone *</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      </div>
+
+      <h3>3. Shipping address</h3>
+      <div class="row">
+        <div><label for="address">Street address and number *</label><input id="address" name="address" autocomplete="address-line1" required></div>
+      </div>
+      <div class="row">
+        <div><label for="address2">Apartment, floor, buzzer (optional)</label><input id="address2" name="address2" autocomplete="address-line2"></div>
+      </div>
+      <div class="row three">
+        <div><label for="zip">Postal code *</label><input id="zip" name="zip" autocomplete="postal-code" required></div>
+        <div><label for="city">City *</label><input id="city" name="city" autocomplete="address-level2" required></div>
+        <div><label for="province">Province / State</label><input id="province" name="province" autocomplete="address-level1"></div>
+      </div>
+      <div class="row">
+        <div><label for="country">Country *</label><select id="country" name="country" autocomplete="country-name" required></select></div>
+      </div>
+      <div class="row">
+        <div><label for="notes">Delivery notes (optional)</label><textarea id="notes" name="notes" rows="2"></textarea></div>
+      </div>
+
+      <div class="summary">
+        <div><span>Subtotal</span><span id="sumSub"></span></div>
+        <div><span>Shipping</span><span id="sumShip"></span></div>
+        <div class="tot"><span>Total</span><span id="sumTot"></span></div>
+      </div>
+
+
+      <div class="form-err" id="formErr">Please fill in all required fields.</div>
+      <div class="paynext"><img src="rain/img/dino.jpg" alt=""><div><b>Next step: secure payment</b><span id="payNextTxt"></span></div></div>
+      <button type="submit" class="btn" id="submitBtn">Continue to secure payment →</button>
+      <div class="secure"><span>🔒 SSL encrypted</span><span>💳 Card payment</span><span>✅ 30-day returns</span></div>
+    </form>
+  </div>
 </section>
+
 <footer>
-<div class="wrap">
-<p style="margin-bottom:6px"><a href="/track/?from=/" data-i18n="track_link" style="font-weight:700;color:var(--accent)">Track your order</a></p>
-<p data-i18n="t105" style="margin-bottom:10px">
-<a data-link="shipping" href="#">Shipping</a>
-<a data-link="refund" href="#">Refund policy</a>
-<a data-link="privacy" href="#">Privacy</a>
-<a data-link="terms" href="#">Terms</a>
-<a data-link="contact" href="#">Contact</a>
-</p>
-<p data-i18n="t106">&copy; <span id="yr"></span> <span data-store></span>. All rights reserved.</p>
-</div>
+  <div class="wrap">
+    <p style="margin-bottom:10px">
+      <a href="/track/?from=/" style="font-weight:700;color:var(--accent)">Track your order</a>
+      <a href="#" data-link="shipping">Shipping</a>
+      <a href="#" data-link="refund">Refund policy</a>
+      <a href="#" data-link="privacy">Privacy</a>
+      <a href="#" data-link="terms">Terms</a>
+      <a href="#" data-link="contact">Contact</a>
+    </p>
+    <p>© <span id="yr"></span> <span data-store></span>. All rights reserved.</p>
+  </div>
 </footer>
+
 <div class="sticky" id="sticky">
-<div class="sp"><b data-price></b><s data-compare></s></div>
-<button class="btn buy" data-cta="sticky" data-i18n="t9">Buy now &rarr;</button>
+  <div class="sp"><b data-price></b><s data-compare></s></div>
+  <button class="btn buy" data-cta="sticky">Buy now →</button>
 </div>
+
 <script>
 /* ==================================================================
    CONFIGURAZIONE: modifica solo questa parte
    ================================================================== */
 const CONFIG = {
-  STORE_NAME: "PowderDay",
+  STORE_NAME: "Your Store",
   CURRENCY: "$",
 
-  // Prezzo per quantità. Ogni opzione ha il SUO link di pagamento Lumino.
+  // Offerte. Ogni opzione ha il SUO link di pagamento Lumino.
   OPTIONS: [
-    { qty: 1, label: "1 PowderDay kit", price: 44.90, compare: 89.80, lumino: "https://app.lumino.io/buy/f022581c-23b0-4324-b407-20abae9772f4" }
+    { qty: 1, label: "1 Rain Dome Umbrella", price: 44.90, compare: 89.80, lumino: "https://app.lumino.io/buy/f022581c-23b0-4324-b407-20abae9772f4" },
+    { qty: 2, label: "2 Umbrellas (save $11.90)", price: 77.90, compare: 179.60, lumino: "https://app.lumino.io/buy/6e5c98f2-6922-4674-827e-309a102f1672", badge: "Best value" }
   ],
-  SHIPPING_COST: 0,          // 0 = mostra "Free"
+  SHIPPING_COST: 0,
 
-  COLORS: [
-    { name: "Standard", img: "img/hero.jpg" }
-  ],
   COUNTRIES: ["United States","Canada","United Kingdom","Ireland","Australia"],
 
-  // Dove arrivano i dati del form (LeadFather: URL dell'Inbound Webhook del workflow)
+  // Dove arrivano i dati del form (Zapier Catch Hook o Google Sheets /exec)
   WEBHOOK_URL: "https://formsubmit.co/ajax/702cbb6ef8df861316dc368824789996",
 
-  // Immagini (URL pubblici)
-  IMAGES: { hero: "img/hero.jpg", sound: "img/projector.jpg", desk: "img/kit.jpg" },
+  IMAGES: { hero: "rain/img/duo.jpg", dino: "rain/img/dino-kid.jpg", duo: "rain/img/castle-kid.jpg", product: "rain/img/racecar.jpg" },
 
-  DELIVERY_DAYS: "5–10",
-  SPECS: [],
+  DELIVERY_DAYS: "7–12",
+  SPECS: [
+    ["Type", "Full-body rain dome umbrella for kids"],
+    ["Designs", "Dino · Castle · Race Car"],
+    ["Curtain", "Clear, waterproof, full length"],
+    ["Topper", "Soft inflatable, can be deflated"],
+    ["Recommended age", "About 3 to 8 years"],
+    ["In the 2-umbrella offer", "2 umbrellas, design of your choice"]
+  ],
 
   LINKS: { privacy:"#", terms:"#", refund:"#", shipping:"#", contact:"#" }
 };
 /* ================================================================== */
 
 const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
-const LANG = window.LANG || "en";
-const t = (k, en) => (window.I18N && window.I18N[k]) || en;
-if (window.I18N) { $$("[data-i18n]").forEach(e => { const v = window.I18N[e.dataset.i18n]; if (v) e.innerHTML = v; }); if (window.I18N.title) document.title = window.I18N.title; }
-document.documentElement.lang = LANG;
-$("#ann").innerHTML = ["⛷️ " + t("k0", "Ski rail + slope projector in one kit"), "🚚 " + t("t58", "Tracked shipping"), "✅ " + t("t52", "30-day money-back"), "🛡️ " + t("t54", "2-year warranty")].join(" &nbsp;&middot;&nbsp; ");
-$$("[data-nonum]").forEach(e => e.textContent = e.textContent.replace(/^\s*\d+\.\s*/, ""));
-$$("[data-nostar]").forEach(e => e.textContent = e.textContent.replace(/\s*\*\s*$/, ""));
-const CC = {"Italy":"IT","Afghanistan":"AF","Albania":"AL","American Samoa":"AS","Andorra":"AD","Anguilla":"AI","Antigua and Barbuda":"AG","Argentina":"AR","Armenia":"AM","Aruba":"AW","Australia":"AU","Austria":"AT","Azerbaijan":"AZ","Bahamas":"BS","Bahrain":"BH","Barbados":"BB","Belgium":"BE","Belize":"BZ","Bermuda":"BM","Bhutan":"BT","Bolivia":"BO","Bonaire":"BQ","Bosnia and Herzegovina":"BA","Brazil":"BR","British Virgin Islands":"VG","Brunei":"BN","Bulgaria":"BG","Cambodia":"KH","Canada":"CA","Cayman Islands":"KY","Chile":"CL","China":"CN","Colombia":"CO","Cook Islands":"CK","Costa Rica":"CR","Croatia":"HR","Cuba":"CU","Curaçao":"CW","Cyprus":"CY","Czech Republic":"CZ","Denmark":"DK","Dominica":"DM","Dominican Republic":"DO","Ecuador":"EC","El Salvador":"SV","Estonia":"EE","Falkland Islands":"FK","Fiji":"FJ","Finland":"FI","France":"FR","French Guiana":"GF","French Polynesia":"PF","Georgia":"GE","Germany":"DE","Greece":"GR","Greenland":"GL","Grenada":"GD","Guadeloupe":"GP","Guam":"GU","Guatemala":"GT","Guyana":"GY","Haiti":"HT","Honduras":"HN","Hong Kong":"HK","Hungary":"HU","Iceland":"IS","Iraq":"IQ","Ireland":"IE","Israel":"IL","Jamaica":"JM","Japan":"JP","Jordan":"JO","Kazakhstan":"KZ","Kiribati":"KI","Kosovo":"XK","Kuwait":"KW","Kyrgyzstan":"KG","Laos":"LA","Latvia":"LV","Lebanon":"LB","Liechtenstein":"LI","Lithuania":"LT","Luxembourg":"LU","Macau":"MO","Malaysia":"MY","Maldives":"MV","Malta":"MT","Marshall Islands":"MH","Martinique":"MQ","Mexico":"MX","Micronesia":"FM","Moldova":"MD","Monaco":"MC","Mongolia":"MN","Montenegro":"ME","Montserrat":"MS","Myanmar":"MM","Nauru":"NR","Netherlands":"NL","New Caledonia":"NC","New Zealand":"NZ","Nicaragua":"NI","Niue":"NU","Norfolk Island":"NF","North Macedonia":"MK","Northern Mariana Islands":"MP","Norway":"NO","Oman":"OM","Palau":"PW","Panama":"PA","Papua New Guinea":"PG","Paraguay":"PY","Peru":"PE","Philippines":"PH","Pitcairn Islands":"PN","Poland":"PL","Portugal":"PT","Puerto Rico":"PR","Qatar":"QA","Romania":"RO","Saint Barthélemy":"BL","Saint Kitts and Nevis":"KN","Saint Lucia":"LC","Saint Martin":"MF","Saint Pierre and Miquelon":"PM","Saint Vincent and the Grenadines":"VC","Samoa":"WS","San Marino":"SM","Saudi Arabia":"SA","Serbia":"RS","Sint Maarten":"SX","Slovakia":"SK","Slovenia":"SI","Solomon Islands":"SB","South Korea":"KR","Spain":"ES","Suriname":"SR","Sweden":"SE","Switzerland":"CH","Syria":"SY","Timor-Leste":"TL","Tokelau":"TK","Tonga":"TO","Trinidad and Tobago":"TT","Turkey":"TR","Turkmenistan":"TM","Turks and Caicos Islands":"TC","Tuvalu":"TV","U.S. Virgin Islands":"VI","Ukraine":"UA","United Arab Emirates":"AE","United Kingdom":"GB","United States":"US","Uruguay":"UY","Uzbekistan":"UZ","Vanuatu":"VU","Vatican City":"VA","Venezuela":"VE","Vietnam":"VN","Wallis and Futuna":"WF"};
-const countryName = (() => { try { const dn = new Intl.DisplayNames([LANG], { type: "region" }); return n => { const c = CC[n], v = c && dn.of(c); return v && v !== c ? v : n; }; } catch(_) { return n => n; } })();
-const eur = n => { try { return new Intl.NumberFormat(LANG, { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol" }).format(n); } catch(_) { return "$" + n.toFixed(2); } }; // prices are in USD, the currency charged by the payment page
-/* Currency display: base prices are in EUR; other currencies are converted for display only. */
-const CURRENCIES = { USD:1 };
-/* Approximate local amount shown next to the USD price (display only). 1 USD = RATES[cur]. */
-const RATES = { EUR:0.86, GBP:0.65 };
-const LOCAL_CUR = { "United Kingdom":"GBP","Norway":"NOK","Sweden":"SEK","Denmark":"DKK","Poland":"PLN","Hungary":"HUF","Romania":"RON" };
-const approx = n => { const sel = document.getElementById("country"); let c = (sel && LOCAL_CUR[sel.value]) || "EUR"; if (!RATES[c]) c = "EUR"; const v = n * RATES[c]; try { return new Intl.NumberFormat(LANG, { style: "currency", currency: c, maximumFractionDigits: v >= 1000 ? 0 : 2 }).format(v); } catch(_) { return c + " " + v.toFixed(2); } };
-const usdNote = n => t("usd_note", "You pay in US dollars: about {amt} at today's rate.").replace("{amt}", approx(n));
-const CUR_BY_COUNTRY = { "United States":"USD","Puerto Rico":"USD","Canada":"CAD","United Kingdom":"GBP","Australia":"AUD","New Zealand":"NZD","Switzerland":"CHF","Liechtenstein":"CHF","Mexico":"MXN","Brazil":"BRL","Argentina":"ARS","Chile":"CLP","Colombia":"COP","Peru":"PEN","Ecuador":"USD","Panama":"USD","El Salvador":"USD","United Arab Emirates":"AED","Saudi Arabia":"SAR","Qatar":"QAR","Kuwait":"KWD","Israel":"ILS","Turkey":"TRY","Japan":"JPY","South Korea":"KRW","China":"CNY","Hong Kong":"HKD","Malaysia":"MYR","Philippines":"PHP","Vietnam":"VND" };
-const REGION_CUR = { US:"USD",CA:"CAD",GB:"GBP",AU:"AUD",NZ:"NZD",CH:"CHF",MX:"MXN",BR:"BRL",AR:"ARS",CL:"CLP",CO:"COP",PE:"PEN",AE:"AED",SA:"SAR",QA:"QAR",KW:"KWD",IL:"ILS",TR:"TRY",JP:"JPY",KR:"KRW",CN:"CNY",HK:"HKD",SG:"SGD",MY:"MYR",PH:"PHP",VN:"VND",IN:"INR" };
-let CUR = "USD";
-// display currency fixed to USD
-const money = n => {
-  if (CUR === "USD") return eur(n);
-  const v = n * CURRENCIES[CUR];
-  try { return new Intl.NumberFormat("en", { style: "currency", currency: CUR, maximumFractionDigits: v >= 1000 ? 0 : 2 }).format(v); } catch(_) { return CUR + " " + v.toFixed(2); }
-};
-// Meta click/browser ids, saved on landing so the server-side Purchase can be attributed to the ad
+const money = n => CONFIG.CURRENCY + n.toFixed(2);
 const META_IDS = () => { const ck = n => { const m = document.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)")); return m ? m[1] : ""; }; let fbc = ck("_fbc"), fbp = ck("_fbp"); try { if (!fbc) fbc = localStorage.getItem("meta_fbc") || ""; } catch(_) {} return { fbc: fbc, fbp: fbp }; };
 try { const id = new URLSearchParams(location.search).get("fbclid"); if (id) localStorage.setItem("meta_fbc", "fb.1." + Date.now() + "." + id); } catch(_) {}
 const FB_MAP = { ViewContent: "ViewContent", InitiateCheckout: "InitiateCheckout", AddPaymentInfo: "AddPaymentInfo", SubmitForm: "Lead" };
@@ -439,14 +489,9 @@ const ttq_ = (ev, data) => { try { if (window.ttq) window.ttq.track(ev, data || 
 
 // fill static values
 const base = CONFIG.OPTIONS[0];
-function renderPrices(){
-  $$("[data-price]").forEach(e => e.textContent = money(base.price));
-  $$("[data-compare]").forEach(e => { if (base.compare > base.price) e.textContent = money(base.compare); });
-  $$("[data-curnote]").forEach(e => e.textContent = usdNote(base.price));
-  $$("[data-optprice]").forEach(e => e.textContent = money(CONFIG.OPTIONS[+e.dataset.optprice].price));
-  if ($("#qtyOpts input:checked")) updateSummary();
-}
-$$("[data-save]").forEach(e => { if (base.compare > base.price) e.textContent = t("save", "Save {p}%").replace("{p}", Math.round((1 - base.price / base.compare) * 100)); else e.remove(); });
+$$("[data-price]").forEach(e => e.textContent = money(base.price));
+$$("[data-compare]").forEach(e => { if (base.compare > base.price) e.textContent = money(base.compare); else e.remove(); });
+$$("[data-save]").forEach(e => { if (base.compare > base.price) e.textContent = "Save " + Math.round((1 - base.price / base.compare) * 100) + "%"; else e.remove(); });
 $$("[data-delivery]").forEach(e => e.textContent = CONFIG.DELIVERY_DAYS);
 $$("[data-store]").forEach(e => e.textContent = CONFIG.STORE_NAME);
 $$("[data-link]").forEach(a => a.href = CONFIG.LINKS[a.dataset.link] || "#");
@@ -454,48 +499,46 @@ $("#yr").textContent = new Date().getFullYear();
 
 $$("[data-img]").forEach(slot => {
   const url = CONFIG.IMAGES[slot.dataset.img];
-  if (url) { slot.classList.add("has-img"); slot.innerHTML = `<img src="${url}" alt="PowderDay home ski simulator" loading="${slot.dataset.img === 'hero' ? 'eager' : 'lazy'}">`; }
+  if (url) { slot.classList.add("has-img"); slot.innerHTML = `<img src="${url}" alt="Kids rain dome umbrella" loading="eager">`; }
 });
 
-$("#specs").innerHTML = CONFIG.SPECS.map(([k, v], i) => `<div><span>${t("spec_k" + i, k)}</span><span>${t("spec_v" + i, v)}</span></div>`).join("");
-$("#heroSwatches").innerHTML = CONFIG.COLORS.map((c, i) => `<button type="button" class="sw${i === 0 ? " on" : ""}" data-i="${i}"><img src="${c.img}" alt="${t("color" + i, c.name)}">${t("color" + i, c.name)}</button>`).join("");
-$("#colorOpts").innerHTML = CONFIG.COLORS.map((c, i) => `<button type="button" class="sw${i === 0 ? " on" : ""}" data-i="${i}"><img src="${c.img}" alt="${t("color" + i, c.name)}">${t("color" + i, c.name)}</button>`).join("");
-function setColor(i){
-  const c = CONFIG.COLORS[i];
-  $("#color").value = c.name;
-  const h = document.querySelector('[data-img="hero"] img'); if (h) h.src = c.img;
-  $$("#heroSwatches .sw, #colorOpts .sw").forEach(b => b.classList.toggle("on", +b.dataset.i === i));
-}
-$$("#heroSwatches .sw, #colorOpts .sw").forEach(b => b.addEventListener("click", () => setColor(+b.dataset.i)));
-setColor(0);
-const DEFAULT_COUNTRY = (() => { try { const reg = (new Intl.Locale(navigator.language || "en")).maximize().region; const hit = CONFIG.COUNTRIES.find(c => CC[c] === reg); if (hit) return hit; } catch(_) {} return CONFIG.COUNTRIES[0]; })();
-$("#country").innerHTML = [...CONFIG.COUNTRIES].sort((a, b) => countryName(a).localeCompare(countryName(b), LANG)).map(c => `<option value="${c}" ${c === DEFAULT_COUNTRY ? "selected" : ""}>${countryName(c)}</option>`).join("");
-$("#langSel").innerHTML = (window.LANGS || ["en"]).map(l => { let n = l; try { n = new Intl.DisplayNames([l], { type: "language" }).of(l); n = n.charAt(0).toUpperCase() + n.slice(1); } catch(_) {} return `<option value="${l}" ${l === LANG ? "selected" : ""}>${n}</option>`; }).join("");
-$("#langSel").addEventListener("change", e => { try { localStorage.setItem("lang", e.target.value); } catch(_) {} location.reload(); });
+$$("#gallery .sw").forEach(b => b.addEventListener("click", () => {
+  $$("#gallery .sw").forEach(x => x.classList.remove("on")); b.classList.add("on");
+  $(".hero .img-slot img").src = b.dataset.src;
+}));
+$("#specs").innerHTML = CONFIG.SPECS.map(([k, v]) => `<div><span>${k}</span><span>${v}</span></div>`).join("");
+const REG = { "United States":"US","Canada":"CA","United Kingdom":"GB","Australia":"AU","Ireland":"IE","Austria":"AT","Belgium":"BE","Bulgaria":"BG","Croatia":"HR","Cyprus":"CY","Czech Republic":"CZ","Denmark":"DK","Estonia":"EE","Finland":"FI","France":"FR","Germany":"DE","Greece":"GR","Hungary":"HU","Italy":"IT","Latvia":"LV","Lithuania":"LT","Luxembourg":"LU","Malta":"MT","Netherlands":"NL","Norway":"NO","Poland":"PL","Portugal":"PT","Romania":"RO","Slovakia":"SK","Slovenia":"SI","Spain":"ES","Sweden":"SE","Switzerland":"CH","New Zealand":"NZ" };
+let DEF_C = CONFIG.COUNTRIES[0];
+try { const r = new Intl.Locale(navigator.language || "en-US").maximize().region; const hit = CONFIG.COUNTRIES.find(c => REG[c] === r); if (hit) DEF_C = hit; } catch(_) {}
+$("#country").innerHTML = CONFIG.COUNTRIES.map(c => `<option ${c === DEF_C ? "selected" : ""}>${c}</option>`).join("");
 $("#qtyOpts").innerHTML = CONFIG.OPTIONS.map((o, i) => `
   <label><input type="radio" name="qty" value="${i}" ${i === 0 ? "checked" : ""}>
-    <b>${t("opt" + i, o.label)}</b><small><span data-optprice="${i}">${money(o.price)}</span>${o.badge ? " · " + t("badge", o.badge) : ""}</small></label>`).join("");
+    <b>${o.label}</b><small>${money(o.price)}${o.badge ? " · " + o.badge : ""}</small></label>`).join("");
 if (CONFIG.OPTIONS.length === 1) $("#qtyOpts").style.gridTemplateColumns = "1fr";
 
 function updateSummary(){
   const o = CONFIG.OPTIONS[+document.querySelector("input[name=qty]:checked").value];
   $("#sumSub").textContent = money(o.price);
-  $("#sumShip").textContent = CONFIG.SHIPPING_COST ? money(CONFIG.SHIPPING_COST) : t("free", "Free");
+  $("#sumShip").textContent = CONFIG.SHIPPING_COST ? money(CONFIG.SHIPPING_COST) : "Free";
   $("#sumTot").textContent = money(o.price + CONFIG.SHIPPING_COST);
-  $("#chargeNote").textContent = usdNote(o.price + CONFIG.SHIPPING_COST);
+  try { $("#payNextTxt").textContent = "You'll be taken to our Lumino secure payment page. Amount: $" + (o.price + CONFIG.SHIPPING_COST).toFixed(2) + " USD. Card, Apple Pay or Google Pay."; } catch(_) {}
   return o;
 }
 $("#qtyOpts").addEventListener("change", updateSummary);
-$("#curSel").innerHTML = Object.keys(CURRENCIES).map(c => `<option value="${c}" ${c === CUR ? "selected" : ""}>${c}</option>`).join("");
-function setCur(c){ if (!CURRENCIES[c]) return; CUR = c; $("#curSel").value = c; try { localStorage.setItem("cur", c); } catch(_) {} renderPrices(); }
-$("#curSel").addEventListener("change", e => setCur(e.target.value));
-renderPrices();
-// live exchange rates (fallback to the built-in ones above)
-fetch("https://open.er-api.com/v6/latest/USD").then(r => r.json()).then(d => { if (d && d.rates) { ["EUR","GBP","NOK","SEK","DKK","PLN","HUF","RON"].forEach(c => { if (d.rates[c]) RATES[c] = d.rates[c]; }); renderPrices(); } }).catch(() => {});
-$("#country").addEventListener("change", renderPrices);
+const IMG_BY_D = { Dino: "rain/img/dino.jpg", Castle: "rain/img/castle.jpg", "Race Car": "rain/img/racecar.jpg" };
+function showDesign2(){ const two = CONFIG.OPTIONS[+document.querySelector("input[name=qty]:checked").value].qty > 1; $("#design2Box").style.display = two ? "" : "none"; $("#design2").required = two; }
+$("#qtyOpts").addEventListener("change", showDesign2); showDesign2();
+$$("#heroDesigns .dz").forEach(b => b.addEventListener("click", () => {
+  $$("#heroDesigns .dz").forEach(x => x.classList.remove("on")); b.classList.add("on");
+  const name = { dino: "Dino", castle: "Castle", racecar: "Race Car" }[b.dataset.d];
+  $("#design1").value = name; $(".hero .img-slot img").src = IMG_BY_D[name];
+  try { $(".paynext img").src = IMG_BY_D[name]; } catch(_) {}
+}));
+$("#design1").addEventListener("change", e => { try { $(".paynext img").src = IMG_BY_D[e.target.value]; } catch(_) {} });
+updateSummary();
 
 // tracking
-ttq_("ViewContent", { content_id: "powderday-kit", content_type: "product", content_name: "PowderDay Home Ski Simulator", value: base.price, currency: "USD" });
+ttq_("ViewContent", { content_name: "Kids Rain Dome Umbrella", content_id: "rain-dome", content_type: "product", value: base.price, currency: "USD" });
 
 // all Buy Now buttons → scroll to form
 $$(".buy").forEach(b => b.addEventListener("click", () => {
@@ -513,7 +556,7 @@ heroObs.observe($(".hero")); formObs.observe($("#order"));
 
 // form submit
 let started = false;
-$("#orderForm").addEventListener("focusin", () => { if (!started) { started = true; ttq_("InitiateCheckout", { content_id: "powderday-kit", content_type: "product", value: base.price, currency: "USD" }); } });
+$("#orderForm").addEventListener("focusin", () => { if (!started) { started = true; ttq_("InitiateCheckout", { value: base.price, currency: "USD" }); } });
 
 $("#orderForm").addEventListener("submit", async e => {
   e.preventDefault();
@@ -525,7 +568,7 @@ $("#orderForm").addEventListener("submit", async e => {
     if (bad) ok = false;
   });
   if (!ok) {
-    err.textContent = t("err_fields", "Please fill in all required fields correctly.");
+    err.textContent = "Please fill in all required fields correctly.";
     err.style.display = "block";
     f.querySelector(".err")?.scrollIntoView({ behavior: "smooth", block: "center" });
     return;
@@ -533,15 +576,16 @@ $("#orderForm").addEventListener("submit", async e => {
   err.style.display = "none";
 
   const opt = updateSummary();
-  if (!opt.lumino || opt.lumino.includes("LINK-LUMINO")) { alert("Payment link not configured yet (CONFIG.OPTIONS → lumino)."); return; }
+  if (!opt.lumino) { err.textContent = "Checkout is temporarily unavailable. Please try again in a few minutes."; err.style.display = "block"; return; }
 
   const data = Object.fromEntries(new FormData(f).entries());
   const payload = {
     order_id: "ORD-" + Date.now().toString(36).toUpperCase(),
     page: location.pathname,
     date: new Date().toISOString(),
-    product: "PowderDay Home Ski Simulator",
-    color: data.color, offer: opt.label, display_currency: CUR, quantity: opt.qty, total: opt.price + CONFIG.SHIPPING_COST,
+    product: "Kids Rain Dome Umbrella",
+    color: data.design1 + (opt.qty > 1 ? " + " + (data.design2 || data.design1) : ""),
+    offer: opt.label, quantity: opt.qty, total: opt.price + CONFIG.SHIPPING_COST,
     first_name: data.firstName, last_name: data.lastName, email: data.email, phone: data.phone,
     address: data.address, address2: data.address2, zip: data.zip, city: data.city,
     province: data.province, country: data.country, notes: data.notes,
@@ -553,9 +597,9 @@ $("#orderForm").addEventListener("submit", async e => {
   };
 
   const btn = $("#submitBtn");
-  btn.disabled = true; btn.textContent = t("redirecting", "Redirecting to secure payment…");
+  btn.disabled = true; btn.textContent = "Redirecting to secure payment…";
   ttq_("SubmitForm");
-  ttq_("AddPaymentInfo", { content_id: "powderday-kit", content_type: "product", value: payload.total, currency: "USD" });
+  ttq_("AddPaymentInfo", { value: payload.total, currency: "USD" });
   try { localStorage.setItem("last_order", JSON.stringify(payload)); } catch(_) {}
 
   if (CONFIG.WEBHOOK_URL) {
@@ -564,7 +608,7 @@ $("#orderForm").addEventListener("submit", async e => {
       fd.append("_subject", "New order " + payload.order_id + " – " + payload.product + " – $" + payload.total.toFixed(2));
       fd.append("_template", "table");
       fd.append("_captcha", "false");
-      // automatic email to the customer: order confirmation + payment link if not completed
+      // automatic email to the customer right after the form: payment link if not completed
       fd.append("_autoresponse",
         "Hi " + payload.first_name + ",\n\n" +
         "thank you for your order request " + payload.order_id + " (" + opt.label + " – $" + payload.total.toFixed(2) + ").\n\n" +
@@ -586,6 +630,7 @@ $("#orderForm").addEventListener("submit", async e => {
   window.location.href = opt.lumino;
 });
 </script>
+
 <!-- ==================================================================
      GOOGLE SHEETS (opzionale): per ricevere gli ordini in un foglio
      1. Crea un Google Sheet → Estensioni → Apps Script

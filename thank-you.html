@@ -50,8 +50,8 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
   try {
     const key = "purchase_tracked_" + (o ? o.order_id : "x");
     if (!localStorage.getItem(key)) {
-      if (window.fbq && window.FB_PIXEL_ID) fbq("track", "Purchase", { value: o ? o.total : 44.90, currency: "USD", content_name: o ? o.product : "PowderDay Home Ski Simulator" });
-      if (window.ttq) window.ttq.track("CompletePayment", { content_id: "powderday-kit", content_type: "product", value: o ? o.total : 44.90, currency: "USD", content_name: o ? o.product : "PowderDay Home Ski Simulator" });
+      if (window.fbq && window.FB_PIXEL_ID) fbq("track", "Purchase", { value: o ? o.total : 44.90, currency: "USD", content_name: o ? o.product : "Kids Rain Dome Umbrella" });
+      if (window.ttq) window.ttq.track("CompletePayment", { content_id: "rain-dome", content_type: "product", value: o ? o.total : 44.90, currency: "USD", content_name: o ? o.product : "Kids Rain Dome Umbrella" });
       localStorage.setItem(key, "1");
     }
   } catch(_) {}

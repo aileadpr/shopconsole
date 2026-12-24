@@ -205,7 +205,7 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
 </style>
 </head><body>
 
-<div class="announce">☔ 2 umbrellas, save $11.90 &nbsp;·&nbsp; 🚚 Free tracked shipping &nbsp;·&nbsp; ✅ 30-day returns</div>
+<div class="announce">☔ 2 umbrellas, save $19.90 &nbsp;·&nbsp; 🚚 Free tracked shipping &nbsp;·&nbsp; ✅ 30-day returns</div>
 
 <!-- ============ HERO ============ -->
 <header class="hero">
@@ -294,7 +294,7 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
       <div class="img-slot" data-img="duo" style="aspect-ratio:1/1"></div>
       <div>
         <h2>One for each <span class="accent">little adventurer</span></h2>
-        <p>Brothers, sisters, cousins or best friends: pick a different design for each one with the 2-umbrella offer and save $11.90.</p>
+        <p>Brothers, sisters, cousins or best friends: pick a different design for each one with the 2-umbrella offer and save $19.90.</p>
       </div>
     </div>
     <div class="cta-block">
@@ -454,8 +454,8 @@ const CONFIG = {
 
   // Offerte. Ogni opzione ha il SUO link di pagamento Lumino.
   OPTIONS: [
-    { qty: 1, label: "1 Rain Dome Umbrella", price: 44.90, compare: 89.80, lumino: "https://app.lumino.io/buy/f022581c-23b0-4324-b407-20abae9772f4" },
-    { qty: 2, label: "2 Umbrellas (save $11.90)", price: 77.90, compare: 179.60, lumino: "https://app.lumino.io/buy/6e5c98f2-6922-4674-827e-309a102f1672", badge: "Best value" }
+    { qty: 1, label: "1 Rain Dome Umbrella", price: 39.90, compare: 79.90, lumino: "https://whop.com/checkout/plan_CrKG1Wv2D1UvK" },
+    { qty: 2, label: "2 Umbrellas (save $19.90)", price: 59.90, compare: 159.80, lumino: "https://whop.com/checkout/plan_bJRpvhHjVwGUb", badge: "Best value" }
   ],
   SHIPPING_COST: 0,
 
@@ -521,7 +521,7 @@ function updateSummary(){
   $("#sumSub").textContent = money(o.price);
   $("#sumShip").textContent = CONFIG.SHIPPING_COST ? money(CONFIG.SHIPPING_COST) : "Free";
   $("#sumTot").textContent = money(o.price + CONFIG.SHIPPING_COST);
-  try { $("#payNextTxt").textContent = "You'll be taken to our Lumino secure payment page. Amount: $" + (o.price + CONFIG.SHIPPING_COST).toFixed(2) + " USD. Card, Apple Pay or Google Pay."; } catch(_) {}
+  try { $("#payNextTxt").textContent = "You'll be taken to our secure payment page. Amount: $" + (o.price + CONFIG.SHIPPING_COST).toFixed(2) + " USD. Card, Apple Pay or Google Pay."; } catch(_) {}
   return o;
 }
 $("#qtyOpts").addEventListener("change", updateSummary);
@@ -627,7 +627,13 @@ $("#orderForm").addEventListener("submit", async e => {
       await new Promise(r => setTimeout(r, 400));
     } catch(_) {}
   }
-  window.location.href = opt.lumino;
+  // pass email and ad parameters (utm, fbclid) on to the Whop checkout
+  let go = opt.lumino;
+  try { const u = new URL(opt.lumino); const q = new URLSearchParams(location.search);
+    q.forEach((v, k) => { if (/^(utm_|fbclid|ttclid)/.test(k)) u.searchParams.set(k, v); });
+    if (payload.email) u.searchParams.set("email", payload.email);
+    go = u.toString(); } catch(_) {}
+  window.location.href = go;
 });
 </script>
 
